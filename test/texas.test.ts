@@ -87,6 +87,12 @@ describe('TX-003 crematory notice', () => {
   it('passes when both notices are on a combined list', () => {
     expect(texasVerdicts(crematory(withNotices(base(), STATUTE, CREMATORY))).out['TX-003']).toBe('pass');
   });
+  it('a crematory license number or the provider\'s retort room makes the provider a crematory', () => {
+    const with_ = (text: string) => texasVerdicts({ ...base(), disclosures: [...base().disclosures, { id: 'unknown', text, page: 2 }] }).out['TX-003'];
+    expect(with_('Cremation is performed at our care center (TFSC Crematory #9001).')).toBe('review');
+    expect(with_('15-minute witness cremation in our Bluebonnet Retort Room · up to 5 people')).toBe('review');
+    expect(with_('The crematory fee is paid to the crematory we use.')).toBe('not_applicable');
+  });
   it('a third-party crematory fee does not make the provider a crematory', () => {
     const x = withItems(base(), item('Crematory fee (paid to Lone Oak Crematory)', 350, '$350'));
     expect(texasVerdicts(x).out['TX-003']).toBe('not_applicable');
