@@ -37,9 +37,10 @@ const CLAIM_SERVICE = /\b(claim|claims|filing|file|process|processing|assignment
 const insuranceItems = (x: GplExtraction) => x.items.filter((i) => INSURANCE_ITEM.test(i.label) && CLAIM_SERVICE.test(i.label));
 const NO_CHARGE = /\b(no charge|free|included|n\/c|complimentary|\$\s*0(\.00)?)\b/i;
 
-// The list says the provider runs its own crematory (not a third-party crematory fee).
+// The list says the provider runs its own crematory (not a third-party crematory fee): in words, by its
+// crematory license number ("TFSC Crematory #NNNN"), or by its retort room. Text is normalized first.
 const OWN_CREMATORY =
-  /\b(our|on site|onsite|own|in house|private) (crematory|crematorium)\b|\b(crematory|crematorium) (is )?(owned|operated|located) (by|on|at)\b|\blicensed crematory\b/;
+  /\b(our|on site|onsite|own|in house|private) (crematory|crematorium)\b|\b(crematory|crematorium) (is )?(owned|operated|located) (by|on|at)\b|\blicensed crematory\b|\b(tfsc )?(crematory|crematorium)( license)?( no| number)? \d{3,}\b|\b(our|the) [a-z ]{0,30}\bretort (room|chamber)\b/;
 
 // 22 TAC §203.46(b)(2)(B)(i): steel by gauge or stainless; wood by type; bronze or copper by weight; or
 // another named material. Plain "wood" or "soft-wood" does not name a type, nor does "oak-stained".
