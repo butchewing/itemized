@@ -12,7 +12,7 @@
    "failed": [],
    "labeledDocs": 17,
    "fields": {
-    "right": 1533,
+    "right": 1532,
     "total": 1549
    },
    "disclosures": {
@@ -20,7 +20,7 @@
     "total": 136
    },
    "agreement": {
-    "agree": 825,
+    "agree": 824,
     "compared": 827
    },
    "falseFails": [],
@@ -29,6 +29,12 @@
     {
      "list": "syn-07",
      "check": "C-060",
+     "expected": "fail",
+     "got": "review"
+    },
+    {
+     "list": "syn-14",
+     "check": "TX-001",
      "expected": "fail",
      "got": "review"
     }
@@ -42,8 +48,8 @@
     }
    ],
    "verdicts": {
-    "fail": 20,
-    "review": 18,
+    "fail": 19,
+    "review": 19,
     "pass": 674,
     "not_applicable": 115
    },
@@ -52,13 +58,13 @@
    "notRun": 0,
    "cost": {
     "n": 17,
-    "mean": 0.03387058235294117,
-    "p90": 0.03770345
+    "mean": 0.034562570588235295,
+    "p90": 0.0388855
    },
    "latencyMs": {
     "n": 17,
-    "mean": 20937.764705882353,
-    "p90": 30228
+    "mean": 52759.05882352941,
+    "p90": 101471
    }
   },
   {
@@ -72,7 +78,7 @@
    "failed": [],
    "labeledDocs": 4,
    "fields": {
-    "right": 340,
+    "right": 345,
     "total": 356
    },
    "disclosures": {
@@ -80,7 +86,7 @@
     "total": 32
    },
    "agreement": {
-    "agree": 190,
+    "agree": 191,
     "compared": 196
    },
    "falseFails": [],
@@ -117,18 +123,11 @@
      "got": "review"
     }
    ],
-   "otherMismatches": [
-    {
-     "list": "syn-03",
-     "check": "C-007",
-     "expected": "pass",
-     "got": "review"
-    }
-   ],
+   "otherMismatches": [],
    "verdicts": {
     "fail": 2,
-    "review": 16,
-    "pass": 148,
+    "review": 15,
+    "pass": 149,
     "not_applicable": 30
    },
    "redactionAdjusted": 0,
@@ -136,13 +135,13 @@
    "notRun": 0,
    "cost": {
     "n": 4,
-    "mean": 0.03831975,
-    "p90": 0.040008249999999995
+    "mean": 0.038190425,
+    "p90": 0.0395827
    },
    "latencyMs": {
     "n": 4,
-    "mean": 21456.75,
-    "p90": 23434
+    "mean": 25325,
+    "p90": 27461
    }
   },
   {
@@ -156,7 +155,7 @@
    "failed": [],
    "labeledDocs": 4,
    "fields": {
-    "right": 337,
+    "right": 341,
     "total": 356
    },
    "disclosures": {
@@ -220,13 +219,13 @@
    "notRun": 0,
    "cost": {
     "n": 4,
-    "mean": 0.03298016249999999,
-    "p90": 0.0363613
+    "mean": 0.0311968375,
+    "p90": 0.032361600000000004
    },
    "latencyMs": {
     "n": 4,
-    "mean": 15683.5,
-    "p90": 18233
+    "mean": 16768.75,
+    "p90": 17705
    }
   },
   {
@@ -244,22 +243,15 @@
     "total": 1549
    },
    "disclosures": {
-    "right": 135,
+    "right": 134,
     "total": 136
    },
    "agreement": {
-    "agree": 807,
+    "agree": 808,
     "compared": 827
    },
    "falseFails": [],
-   "missedFails": [
-    {
-     "list": "syn-07",
-     "check": "C-060",
-     "expected": "fail",
-     "got": "pass"
-    }
-   ],
+   "missedFails": [],
    "failsToReview": [
     {
      "list": "syn-03",
@@ -328,6 +320,12 @@
      "got": "review"
     },
     {
+     "list": "syn-07",
+     "check": "C-060",
+     "expected": "fail",
+     "got": "review"
+    },
+    {
      "list": "syn-08",
      "check": "C-061",
      "expected": "fail",
@@ -370,32 +368,26 @@
      "check": "C-061",
      "expected": "pass",
      "got": "review"
-    },
-    {
-     "list": "syn-16",
-     "check": "TX-004",
-     "expected": "pass",
-     "got": "not_applicable"
     }
    ],
    "verdicts": {
     "fail": 3,
-    "review": 34,
+    "review": 35,
     "pass": 674,
-    "not_applicable": 116
+    "not_applicable": 115
    },
    "redactionAdjusted": 0,
    "checksRun": 827,
    "notRun": 0,
    "cost": {
     "n": 17,
-    "mean": 0.027777399999999997,
-    "p90": 0.0294423
+    "mean": 0.028452432352941176,
+    "p90": 0.03176165
    },
    "latencyMs": {
     "n": 17,
-    "mean": 15248.470588235294,
-    "p90": 17229
+    "mean": 16098.35294117647,
+    "p90": 20051
    }
   },
   {
@@ -413,26 +405,25 @@
     "total": 1549
    },
    "disclosures": {
-    "right": 135,
+    "right": 134,
     "total": 136
    },
    "agreement": {
-    "agree": 823,
+    "agree": 824,
     "compared": 827
    },
    "falseFails": [],
-   "missedFails": [
-    {
-     "list": "syn-07",
-     "check": "C-060",
-     "expected": "fail",
-     "got": "pass"
-    }
-   ],
+   "missedFails": [],
    "failsToReview": [
     {
      "list": "syn-07",
      "check": "C-005",
+     "expected": "fail",
+     "got": "review"
+    },
+    {
+     "list": "syn-07",
+     "check": "C-060",
      "expected": "fail",
      "got": "review"
     }
@@ -443,32 +434,26 @@
      "check": "C-061",
      "expected": "pass",
      "got": "review"
-    },
-    {
-     "list": "syn-16",
-     "check": "TX-004",
-     "expected": "pass",
-     "got": "not_applicable"
     }
    ],
    "verdicts": {
     "fail": 19,
-    "review": 18,
+    "review": 19,
     "pass": 674,
-    "not_applicable": 116
+    "not_applicable": 115
    },
    "redactionAdjusted": 0,
    "checksRun": 827,
    "notRun": 0,
    "cost": {
     "n": 17,
-    "mean": 0.027777399999999997,
-    "p90": 0.0294423
+    "mean": 0.028452432352941176,
+    "p90": 0.03176165
    },
    "latencyMs": {
     "n": 17,
-    "mean": 15248.470588235294,
-    "p90": 17229
+    "mean": 16098.35294117647,
+    "p90": 20051
    }
   },
   {
@@ -502,13 +487,13 @@
    "notRun": 0,
    "cost": {
     "n": 1,
-    "mean": 0.02944045,
-    "p90": 0.02944045
+    "mean": 0.03557525,
+    "p90": 0.03557525
    },
    "latencyMs": {
     "n": 1,
-    "mean": 14497,
-    "p90": 14497
+    "mean": 35934,
+    "p90": 35934
    }
   },
   {
@@ -1132,8 +1117,8 @@
    ],
    "verdicts": {
     "fail": 3,
-    "review": 34,
-    "pass": 675,
+    "review": 35,
+    "pass": 674,
     "not_applicable": 115
    },
    "redactionAdjusted": 0,
@@ -1141,13 +1126,13 @@
    "notRun": 0,
    "cost": {
     "n": 17,
-    "mean": 0.02804471764705882,
-    "p90": 0.030593099999999998
+    "mean": 0.027889564705882358,
+    "p90": 0.0302143
    },
    "latencyMs": {
     "n": 17,
-    "mean": 15421.176470588236,
-    "p90": 17615
+    "mean": 16347.941176470587,
+    "p90": 17854
    }
   },
   {
@@ -1199,8 +1184,8 @@
    ],
    "verdicts": {
     "fail": 19,
-    "review": 18,
-    "pass": 675,
+    "review": 19,
+    "pass": 674,
     "not_applicable": 115
    },
    "redactionAdjusted": 0,
@@ -1208,13 +1193,13 @@
    "notRun": 0,
    "cost": {
     "n": 17,
-    "mean": 0.02804471764705882,
-    "p90": 0.030593099999999998
+    "mean": 0.027889564705882358,
+    "p90": 0.0302143
    },
    "latencyMs": {
     "n": 17,
-    "mean": 15421.176470588236,
-    "p90": 17615
+    "mean": 16347.941176470587,
+    "p90": 17854
    }
   },
   {
@@ -1273,13 +1258,13 @@
    "notRun": 0,
    "cost": {
     "n": 1,
-    "mean": 0.0253865,
-    "p90": 0.0253865
+    "mean": 0.03210135,
+    "p90": 0.03210135
    },
    "latencyMs": {
     "n": 1,
-    "mean": 13645,
-    "p90": 13645
+    "mean": 23064,
+    "p90": 23064
    }
   },
   {
@@ -1313,13 +1298,13 @@
    "notRun": 0,
    "cost": {
     "n": 1,
-    "mean": 0.0253865,
-    "p90": 0.0253865
+    "mean": 0.03210135,
+    "p90": 0.03210135
    },
    "latencyMs": {
     "n": 1,
-    "mean": 13645,
-    "p90": 13645
+    "mean": 23064,
+    "p90": 23064
    }
   }
  ],
@@ -1328,7 +1313,7 @@
    "set": "a",
    "key": "syn-01",
    "list": "syn-01",
-   "auditId": "c44b4d1b-d8c9-4b95-87be-468be2e324a4",
+   "auditId": "d8e43c0f-87a8-4aff-9fab-3e10e9faa304",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -1406,8 +1391,8 @@
     }
    },
    "cost": {
-    "usd": 0.03264125,
-    "ms": 19990,
+    "usd": 0.0320745,
+    "ms": 26154,
     "complete": true
    },
    "extraction": {
@@ -1428,7 +1413,7 @@
    "set": "a",
    "key": "syn-02",
    "list": "syn-02",
-   "auditId": "270966e4-8814-4f27-a4ab-da6cb1839cd9",
+   "auditId": "4150ad09-7146-40fd-b40f-7db3718794d1",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -1506,8 +1491,8 @@
     }
    },
    "cost": {
-    "usd": 0.035418,
-    "ms": 17997,
+    "usd": 0.03683175,
+    "ms": 34068,
     "complete": true
    },
    "extraction": {
@@ -1528,7 +1513,7 @@
    "set": "a",
    "key": "syn-03",
    "list": "syn-03",
-   "auditId": "7f799d92-7d69-4157-afb8-7d472f325643",
+   "auditId": "28c11f85-7e1a-45a0-a331-2521e4a86f63",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -1606,8 +1591,8 @@
     }
    },
    "cost": {
-    "usd": 0.033344,
-    "ms": 21709,
+    "usd": 0.03363575,
+    "ms": 34075,
     "complete": true
    },
    "extraction": {
@@ -1628,7 +1613,7 @@
    "set": "a",
    "key": "syn-04",
    "list": "syn-04",
-   "auditId": "3a1ee36b-a5d9-4ab3-aa25-9ed1f3b767dd",
+   "auditId": "6c28188b-232a-4537-9fcb-51d02bf947b9",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -1706,8 +1691,8 @@
     }
    },
    "cost": {
-    "usd": 0.03142,
-    "ms": 15489,
+    "usd": 0.0324215,
+    "ms": 29590,
     "complete": true
    },
    "extraction": {
@@ -1728,7 +1713,7 @@
    "set": "a",
    "key": "syn-05",
    "list": "syn-05",
-   "auditId": "cc2236d5-022d-4dd8-9305-1f81bb5b9bea",
+   "auditId": "51261d5e-bee6-4423-ba4b-078aea13d39a",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -1806,8 +1791,8 @@
     }
    },
    "cost": {
-    "usd": 0.0312812,
-    "ms": 16307,
+    "usd": 0.033322000000000004,
+    "ms": 112848,
     "complete": true
    },
    "extraction": {
@@ -1828,7 +1813,7 @@
    "set": "a",
    "key": "syn-06",
    "list": "syn-06",
-   "auditId": "762786dc-d580-4e81-834f-7ac9fcceb841",
+   "auditId": "8a78d721-ad04-44c4-9e4c-a0fb81c291a1",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -1906,8 +1891,8 @@
     }
    },
    "cost": {
-    "usd": 0.03203125,
-    "ms": 15009,
+    "usd": 0.0324335,
+    "ms": 101471,
     "complete": true
    },
    "extraction": {
@@ -1928,7 +1913,7 @@
    "set": "a",
    "key": "syn-07",
    "list": "syn-07",
-   "auditId": "5b0bf5eb-343c-48d0-b896-2d792af1adf5",
+   "auditId": "b66d8cdd-9a06-45f1-9b40-95feeb366947",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2012,8 +1997,8 @@
     }
    },
    "cost": {
-    "usd": 0.033149250000000005,
-    "ms": 19405,
+    "usd": 0.0341635,
+    "ms": 70564,
     "complete": true
    },
    "extraction": {
@@ -2034,7 +2019,7 @@
    "set": "a",
    "key": "syn-08",
    "list": "syn-08",
-   "auditId": "216cacdd-11ee-443a-9ace-3243454b6272",
+   "auditId": "27981e2f-e407-47d2-a537-5a3638ff7956",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2112,8 +2097,8 @@
     }
    },
    "cost": {
-    "usd": 0.033533,
-    "ms": 22630,
+    "usd": 0.0322395,
+    "ms": 54341,
     "complete": true
    },
    "extraction": {
@@ -2134,7 +2119,7 @@
    "set": "a",
    "key": "syn-09",
    "list": "syn-09",
-   "auditId": "005552af-fedc-4e34-a992-9e69d6c7cf41",
+   "auditId": "ffc112be-9ea0-42e7-865e-1ae8b7e024ff",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2212,8 +2197,8 @@
     }
    },
    "cost": {
-    "usd": 0.03581145,
-    "ms": 30228,
+    "usd": 0.03284575,
+    "ms": 34224,
     "complete": true
    },
    "extraction": {
@@ -2234,7 +2219,7 @@
    "set": "a",
    "key": "syn-10",
    "list": "syn-10",
-   "auditId": "9db2e560-0f33-42b0-87b1-15a3de5e5863",
+   "auditId": "b2e50e35-51bb-4394-add5-c36221a6c45b",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2312,8 +2297,8 @@
     }
    },
    "cost": {
-    "usd": 0.041554999999999995,
-    "ms": 33208,
+    "usd": 0.0388855,
+    "ms": 58450,
     "complete": true
    },
    "extraction": {
@@ -2334,7 +2319,7 @@
    "set": "a",
    "key": "syn-11",
    "list": "syn-11",
-   "auditId": "e1f3c0b5-06bc-4049-a600-69a8f3979fe4",
+   "auditId": "1cab9e73-6686-4dd3-98a7-bf4d07c87a65",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2412,8 +2397,8 @@
     }
    },
    "cost": {
-    "usd": 0.03138495,
-    "ms": 18129,
+    "usd": 0.03446275,
+    "ms": 41013,
     "complete": true
    },
    "extraction": {
@@ -2435,7 +2420,7 @@
    "set": "a",
    "key": "syn-12",
    "list": "syn-12",
-   "auditId": "53b6bb3f-6e22-4212-9778-9c0b26565531",
+   "auditId": "84262deb-b1c7-4b28-bd3e-84eef8d8ecd1",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2513,8 +2498,8 @@
     }
    },
    "cost": {
-    "usd": 0.03395845,
-    "ms": 19276,
+    "usd": 0.0344905,
+    "ms": 54335,
     "complete": true
    },
    "extraction": {
@@ -2535,7 +2520,7 @@
    "set": "a",
    "key": "syn-13",
    "list": "syn-13",
-   "auditId": "8e4a260f-5e2c-4d6d-a0be-72a0b8d85712",
+   "auditId": "d06195b7-166e-4e50-89df-d41b257c9cbf",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2613,8 +2598,8 @@
     }
    },
    "cost": {
-    "usd": 0.0323647,
-    "ms": 17766,
+    "usd": 0.03357675,
+    "ms": 59298,
     "complete": true
    },
    "extraction": {
@@ -2635,7 +2620,7 @@
    "set": "a",
    "key": "syn-14",
    "list": "syn-14",
-   "auditId": "52943727-d232-4018-9c8c-97d0e605675b",
+   "auditId": "052ce200-aa1e-458c-a8e8-f8268b405bc2",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2685,7 +2670,7 @@
       "C-081": "pass",
       "C-082": "pass",
       "C-083": "pass",
-      "TX-001": "fail",
+      "TX-001": "review",
       "TX-002": "pass",
       "TX-003": "not_applicable",
       "TX-004": "not_applicable",
@@ -2694,8 +2679,8 @@
      },
      "redactionAdjusted": [],
      "counts": {
-      "fail": 1,
-      "review": 0,
+      "fail": 0,
+      "review": 1,
       "pass": 42,
       "not_applicable": 6
      },
@@ -2703,23 +2688,29 @@
      "notRun": [],
      "labels": {
       "compared": 49,
-      "agree": 49,
+      "agree": 48,
       "falseFail": [],
       "missedFail": [],
-      "failToReview": [],
+      "failToReview": [
+       {
+        "check": "TX-001",
+        "expected": "fail",
+        "got": "review"
+       }
+      ],
       "other": [],
       "notRun": []
      }
     }
    },
    "cost": {
-    "usd": 0.03152245,
-    "ms": 29536,
+    "usd": 0.03889575,
+    "ms": 41313,
     "complete": true
    },
    "extraction": {
     "fields": {
-     "right": 90,
+     "right": 89,
      "total": 91
     },
     "disclosures": {
@@ -2727,7 +2718,8 @@
      "total": 8
     },
     "misses": [
-     "address: want \"77 Ferry Landing Road Rosamond, TX 77996 Funeral Establishment License No. 4F017\" got \"77 Ferry Landing Road, Rosamond, TX 77996\""
+     "address: want \"77 Ferry Landing Road Rosamond, TX 77996 Funeral Establishment License No. 4F017\" got \"77 Ferry Landing Road, Rosamond, TX 77996\"",
+     "priceText Filing a Claim for Life Insurance Proceeds on Behalf of the Beneficiaries: want \"$______\" got null"
     ]
    }
   },
@@ -2735,7 +2727,7 @@
    "set": "a",
    "key": "syn-15",
    "list": "syn-15",
-   "auditId": "788ed69f-917d-41d4-a970-142eb930c566",
+   "auditId": "dd12529c-517a-4265-9ff9-9daf57eb72ba",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2813,8 +2805,8 @@
     }
    },
    "cost": {
-    "usd": 0.03377475,
-    "ms": 17710,
+    "usd": 0.03534575,
+    "ms": 33141,
     "complete": true
    },
    "extraction": {
@@ -2835,7 +2827,7 @@
    "set": "a",
    "key": "syn-16",
    "list": "syn-16",
-   "auditId": "ce1d732c-c314-486d-bbfc-f6942a2ae697",
+   "auditId": "2eb02937-07c4-406b-97cc-bcfd4ebc05e9",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -2913,8 +2905,8 @@
     }
    },
    "cost": {
-    "usd": 0.03770345,
-    "ms": 27055,
+    "usd": 0.03780525,
+    "ms": 46956,
     "complete": true
    },
    "extraction": {
@@ -2935,7 +2927,7 @@
    "set": "a",
    "key": "syn-17",
    "list": "syn-17",
-   "auditId": "5bc3ce71-fbc9-47a9-8127-914d435f6b72",
+   "auditId": "5f2043a1-f496-44ce-9f91-74dbe4df5b2b",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -3013,8 +3005,8 @@
     }
    },
    "cost": {
-    "usd": 0.03490675,
-    "ms": 14498,
+    "usd": 0.0341337,
+    "ms": 65063,
     "complete": true
    },
    "extraction": {
@@ -3033,7 +3025,7 @@
    "set": "b",
    "key": "syn-01 photos",
    "list": "syn-01",
-   "auditId": "f5b3e514-1b98-44af-8a0e-3ed84f273ef7",
+   "auditId": "71c3d7fe-81fe-44b0-96ca-3aa740691057",
    "status": "done",
    "error": null,
    "input": "images",
@@ -3111,8 +3103,8 @@
     }
    },
    "cost": {
-    "usd": 0.037567500000000004,
-    "ms": 18898,
+    "usd": 0.03771475,
+    "ms": 24715,
     "complete": true
    },
    "extraction": {
@@ -3133,7 +3125,7 @@
    "set": "b",
    "key": "syn-03 photos",
    "list": "syn-03",
-   "auditId": "a6b95436-be80-422c-b201-ede967e54bcb",
+   "auditId": "ed1ece88-7d35-4e28-b52f-8b9d5397bb26",
    "status": "done",
    "error": null,
    "input": "images",
@@ -3146,7 +3138,7 @@
       "C-004": "pass",
       "C-005": "pass",
       "C-006": "pass",
-      "C-007": "review",
+      "C-007": "pass",
       "C-010": "pass",
       "C-011": "pass",
       "C-020": "pass",
@@ -3193,15 +3185,15 @@
      "redactionAdjusted": [],
      "counts": {
       "fail": 1,
-      "review": 4,
-      "pass": 34,
+      "review": 3,
+      "pass": 35,
       "not_applicable": 10
      },
      "checksRun": 49,
      "notRun": [],
      "labels": {
       "compared": 49,
-      "agree": 46,
+      "agree": 47,
       "falseFail": [],
       "missedFail": [],
       "failToReview": [
@@ -3216,25 +3208,19 @@
         "got": "review"
        }
       ],
-      "other": [
-       {
-        "check": "C-007",
-        "expected": "pass",
-        "got": "review"
-       }
-      ],
+      "other": [],
       "notRun": []
      }
     }
    },
    "cost": {
-    "usd": 0.040008249999999995,
-    "ms": 23408,
+    "usd": 0.03847875,
+    "ms": 24513,
     "complete": true
    },
    "extraction": {
     "fields": {
-     "right": 76,
+     "right": 78,
      "total": 86
     },
     "disclosures": {
@@ -3244,10 +3230,8 @@
     "misses": [
      "address: want \"9 Tamsin Court Ravel, TX 78998 Funeral Establishment License No. 4F017\" got \"9 Tamsin Court, Ravel, TX 78998\"",
      "phone: want \"(830) 555-0163\" got \"(830) 355-0163\"",
-     "effectiveDate.raw: want \"September 1, 2026\" got \"These prices are effective as of September 1, 2025.\"",
-     "effectiveDate.iso: want 2026-09-01 got 2025-09-01",
-     "price Use of Facilities and Staff for Memorial Service at the Funeral Home: want $595 got price=395 range=null",
-     "priceText Use of Facilities and Staff for Memorial Service at the Funeral Home: want \"$595\" got \"$395\"",
+     "price Use of Facilities and Staff for Memorial Service at the Funeral Home: want $595 got price=393 range=null",
+     "priceText Use of Facilities and Staff for Memorial Service at the Funeral Home: want \"$595\" got \"$393\"",
      "price Use of Equipment and Staff for Graveside Service: want $450 got price=430 range=null",
      "priceText Use of Equipment and Staff for Graveside Service: want \"$450\" got \"$430\"",
      "price Caskets: want $995 to $11,950 got price=null range=[925,11950]",
@@ -3259,7 +3243,7 @@
    "set": "b",
    "key": "syn-09 photos",
    "list": "syn-09",
-   "auditId": "34c4ddc7-efa1-41d4-a6e9-eff1c4c650b7",
+   "auditId": "7de65fcc-02b5-45fc-a0e3-60bead25b0e4",
    "status": "done",
    "error": null,
    "input": "images",
@@ -3353,13 +3337,13 @@
     }
    },
    "cost": {
-    "usd": 0.0362595,
-    "ms": 20087,
+    "usd": 0.0369855,
+    "ms": 24611,
     "complete": true
    },
    "extraction": {
     "fields": {
-     "right": 83,
+     "right": 86,
      "total": 87
     },
     "disclosures": {
@@ -3367,9 +3351,7 @@
      "total": 8
     },
     "misses": [
-     "address: want \"88 Caprock Trail Ellery, TX 79998 Funeral Establishment License No. 4F017\" got \"88 Caprock Trail, Ellery, TX 79998\"",
-     "item missing: B. Direct cremation with a fiberboard container [$1,695]",
-     "extra priced item: B. Direct cremation with container provided by the purchaser [$1,695]"
+     "address: want \"88 Caprock Trail Ellery, TX 79998 Funeral Establishment License No. 4F017\" got \"88 Caprock Trail, Ellery, TX 79998\""
     ]
    }
   },
@@ -3377,7 +3359,7 @@
    "set": "b",
    "key": "syn-10 photos",
    "list": "syn-10",
-   "auditId": "fc2947e6-55e3-45a7-aa83-74d4b24bae98",
+   "auditId": "de43c3b9-8ccf-47e4-b773-403818253930",
    "status": "done",
    "error": null,
    "input": "images",
@@ -3455,8 +3437,8 @@
     }
    },
    "cost": {
-    "usd": 0.03944375,
-    "ms": 23434,
+    "usd": 0.0395827,
+    "ms": 27461,
     "complete": true
    },
    "extraction": {
@@ -3477,7 +3459,7 @@
    "set": "c",
    "key": "syn-01 photos",
    "list": "syn-01",
-   "auditId": "9ec7cb2f-52a5-4ef5-a861-756eab41e033",
+   "auditId": "b428ac3e-aa86-489c-82da-f63660dc2898",
    "status": "done",
    "error": null,
    "input": "images",
@@ -3555,8 +3537,8 @@
     }
    },
    "cost": {
-    "usd": 0.032640749999999996,
-    "ms": 14837,
+    "usd": 0.0294627,
+    "ms": 17705,
     "complete": true
    },
    "extraction": {
@@ -3577,7 +3559,7 @@
    "set": "c",
    "key": "syn-03 photos",
    "list": "syn-03",
-   "auditId": "0b07c484-0f6e-4de4-8735-79b231fa9cd6",
+   "auditId": "9e3fb04c-4884-4cb5-9200-42b77aa2041a",
    "status": "done",
    "error": null,
    "input": "images",
@@ -3672,13 +3654,13 @@
     }
    },
    "cost": {
-    "usd": 0.0310818,
-    "ms": 14511,
+    "usd": 0.032361600000000004,
+    "ms": 16278,
     "complete": true
    },
    "extraction": {
     "fields": {
-     "right": 74,
+     "right": 75,
      "total": 86
     },
     "disclosures": {
@@ -3687,18 +3669,16 @@
     },
     "misses": [
      "address: want \"9 Tamsin Court Ravel, TX 78998 Funeral Establishment License No. 4F017\" got \"9 Tamsin Court, Ravel, TX 78998\"",
-     "phone: want \"(830) 555-0163\" got \"(830) 355-0163\"",
-     "effectiveDate.raw: want \"September 1, 2026\" got \"These prices are effective as of September 1, 2025\"",
+     "effectiveDate.raw: want \"September 1, 2026\" got \"September 1, 2025\"",
      "effectiveDate.iso: want 2026-09-01 got 2025-09-01",
-     "price Dressing and casketing: want $225 got price=285 range=null",
-     "priceText Dressing and casketing: want \"$225\" got \"$285\"",
      "price Use of Facilities and Staff for Funeral Ceremony at the Funeral Home: want $695 got price=645 range=null",
      "priceText Use of Facilities and Staff for Funeral Ceremony at the Funeral Home: want \"$695\" got \"$645\"",
      "price Use of Facilities and Staff for Memorial Service at the Funeral Home: want $595 got price=395 range=null",
      "priceText Use of Facilities and Staff for Memorial Service at the Funeral Home: want \"$595\" got \"$395\"",
      "price Caskets: want $995 to $11,950 got price=null range=[945,11950]",
      "priceText Caskets: want \"$995 to $11,950\" got \"$945 to $11,950\"",
-     "disclosure text not verbatim (D-alt-container): If you want to arrange a direct cremation, you can use an alternative container. Alternati"
+     "price Receiving Remains from Another Funeral Home: want $2,195 got price=1195 range=null",
+     "priceText Receiving Remains from Another Funeral Home: want \"$2,195\" got \"$1,195\""
     ]
    }
   },
@@ -3706,7 +3686,7 @@
    "set": "c",
    "key": "syn-09 photos",
    "list": "syn-09",
-   "auditId": "3d42af5d-00e5-4247-87e3-8fc7cd7cd57a",
+   "auditId": "54cea2dd-9a0b-4633-9729-430d56262a2f",
    "status": "done",
    "error": null,
    "input": "images",
@@ -3800,13 +3780,13 @@
     }
    },
    "cost": {
-    "usd": 0.0318368,
-    "ms": 15153,
+    "usd": 0.03096795,
+    "ms": 16899,
     "complete": true
    },
    "extraction": {
     "fields": {
-     "right": 83,
+     "right": 86,
      "total": 87
     },
     "disclosures": {
@@ -3814,9 +3794,7 @@
      "total": 8
     },
     "misses": [
-     "address: want \"88 Caprock Trail Ellery, TX 79998 Funeral Establishment License No. 4F017\" got \"88 Caprock Trail, Ellery, TX 79998\"",
-     "item missing: Transfer of Remains to the Funeral Home [$495]",
-     "extra priced item: Transfer of Remains to the Funeral Home within a 25 mile radius; beyond this radius we charge $3.50 per mile [$495]"
+     "address: want \"88 Caprock Trail Ellery, TX 79998 Funeral Establishment License No. 4F017\" got \"88 Caprock Trail, Ellery, TX 79998\""
     ]
    }
   },
@@ -3824,7 +3802,7 @@
    "set": "c",
    "key": "syn-10 photos",
    "list": "syn-10",
-   "auditId": "186e32bd-e923-4286-b7f4-f6d91936d1f3",
+   "auditId": "9b4e008d-1861-4ccd-8c59-26c461b1d117",
    "status": "done",
    "error": null,
    "input": "images",
@@ -3902,8 +3880,8 @@
     }
    },
    "cost": {
-    "usd": 0.0363613,
-    "ms": 18233,
+    "usd": 0.0319951,
+    "ms": 16193,
     "complete": true
    },
    "extraction": {
@@ -3925,7 +3903,7 @@
    "set": "d",
    "key": "syn-01",
    "list": "syn-01",
-   "auditId": "82fe13ed-8a0a-4f0e-80cf-4ccb61f4c683",
+   "auditId": "877ec0f6-eb46-4a02-be6a-4a6952b84873",
    "status": "done",
    "error": null,
    "input": "images",
@@ -4074,8 +4052,8 @@
     }
    },
    "cost": {
-    "usd": 0.0274905,
-    "ms": 16336,
+    "usd": 0.03306675,
+    "ms": 17813,
     "complete": true
    },
    "extraction": {
@@ -4096,7 +4074,7 @@
    "set": "d",
    "key": "syn-02",
    "list": "syn-02",
-   "auditId": "afe0da3f-bbd6-4365-b3d6-f4861a9a05a4",
+   "auditId": "c0cb99b7-c0ff-4a5d-aaeb-da7c0cb3201c",
    "status": "done",
    "error": null,
    "input": "images",
@@ -4245,8 +4223,8 @@
     }
    },
    "cost": {
-    "usd": 0.029403349999999998,
-    "ms": 15284,
+    "usd": 0.03079945,
+    "ms": 20051,
     "complete": true
    },
    "extraction": {
@@ -4267,7 +4245,7 @@
    "set": "d",
    "key": "syn-03",
    "list": "syn-03",
-   "auditId": "f2aa6449-49a2-48c3-987a-5e59cd2e9a9d",
+   "auditId": "043abd20-4853-4982-8c57-225e271d79dd",
    "status": "done",
    "error": null,
    "input": "images",
@@ -4427,8 +4405,8 @@
     }
    },
    "cost": {
-    "usd": 0.02639525,
-    "ms": 13998,
+    "usd": 0.029718650000000003,
+    "ms": 16653,
     "complete": true
    },
    "extraction": {
@@ -4449,7 +4427,7 @@
    "set": "d",
    "key": "syn-04",
    "list": "syn-04",
-   "auditId": "a5a19bf8-0de0-458b-97ba-e2256283c932",
+   "auditId": "69da5514-2ea9-485f-b531-205000bbda77",
    "status": "done",
    "error": null,
    "input": "images",
@@ -4609,8 +4587,8 @@
     }
    },
    "cost": {
-    "usd": 0.025891,
-    "ms": 12392,
+    "usd": 0.025374349999999997,
+    "ms": 13954,
     "complete": true
    },
    "extraction": {
@@ -4631,7 +4609,7 @@
    "set": "d",
    "key": "syn-05",
    "list": "syn-05",
-   "auditId": "a7048d25-a49d-45ca-aaad-b2e6b4079bdf",
+   "auditId": "efaaf8bc-592e-48af-b204-f4f394c9ac2f",
    "status": "done",
    "error": null,
    "input": "images",
@@ -4791,8 +4769,8 @@
     }
    },
    "cost": {
-    "usd": 0.02688585,
-    "ms": 16358,
+    "usd": 0.027240350000000003,
+    "ms": 16082,
     "complete": true
    },
    "extraction": {
@@ -4813,7 +4791,7 @@
    "set": "d",
    "key": "syn-06",
    "list": "syn-06",
-   "auditId": "deb27ab1-0d86-4948-8df9-673ddc25bf93",
+   "auditId": "88b02f93-dfa9-459e-87d3-b99e35868db2",
    "status": "done",
    "error": null,
    "input": "images",
@@ -4978,8 +4956,8 @@
     }
    },
    "cost": {
-    "usd": 0.026319099999999998,
-    "ms": 13984,
+    "usd": 0.030123650000000002,
+    "ms": 14757,
     "complete": true
    },
    "extraction": {
@@ -5000,7 +4978,7 @@
    "set": "d",
    "key": "syn-07",
    "list": "syn-07",
-   "auditId": "991f0cb4-0b26-460d-839e-53689296ee31",
+   "auditId": "0c162c26-5252-4c4c-a5b7-a985a46a41b9",
    "status": "done",
    "error": null,
    "input": "images",
@@ -5038,7 +5016,7 @@
       "C-051": "pass",
       "C-052": "pass",
       "C-053": "pass",
-      "C-060": "pass",
+      "C-060": "review",
       "C-061": "review",
       "C-070": "pass",
       "C-071": "pass",
@@ -5054,8 +5032,8 @@
      "redactionAdjusted": [],
      "counts": {
       "fail": 0,
-      "review": 3,
-      "pass": 35,
+      "review": 4,
+      "pass": 34,
       "not_applicable": 5
      },
      "checksRun": 43,
@@ -5064,13 +5042,7 @@
       "compared": 43,
       "agree": 39,
       "falseFail": [],
-      "missedFail": [
-       {
-        "check": "C-060",
-        "expected": "fail",
-        "got": "pass"
-       }
-      ],
+      "missedFail": [],
       "failToReview": [
        {
         "check": "C-003",
@@ -5079,6 +5051,11 @@
        },
        {
         "check": "C-005",
+        "expected": "fail",
+        "got": "review"
+       },
+       {
+        "check": "C-060",
         "expected": "fail",
         "got": "review"
        }
@@ -5126,7 +5103,7 @@
       "C-051": "pass",
       "C-052": "pass",
       "C-053": "pass",
-      "C-060": "pass",
+      "C-060": "review",
       "C-061": "review",
       "C-070": "pass",
       "C-071": "pass",
@@ -5142,8 +5119,8 @@
      "redactionAdjusted": [],
      "counts": {
       "fail": 1,
-      "review": 2,
-      "pass": 35,
+      "review": 3,
+      "pass": 34,
       "not_applicable": 5
      },
      "checksRun": 43,
@@ -5152,16 +5129,15 @@
       "compared": 43,
       "agree": 40,
       "falseFail": [],
-      "missedFail": [
-       {
-        "check": "C-060",
-        "expected": "fail",
-        "got": "pass"
-       }
-      ],
+      "missedFail": [],
       "failToReview": [
        {
         "check": "C-005",
+        "expected": "fail",
+        "got": "review"
+       },
+       {
+        "check": "C-060",
         "expected": "fail",
         "got": "review"
        }
@@ -5178,8 +5154,8 @@
     }
    },
    "cost": {
-    "usd": 0.02631,
-    "ms": 13007,
+    "usd": 0.026167100000000002,
+    "ms": 13573,
     "complete": true
    },
    "extraction": {
@@ -5193,7 +5169,7 @@
     },
     "misses": [
      "address: want \"Funeral Establishment License No. 4F017\" got null",
-     "effectiveDate.raw: want null got \"null\"",
+     "effectiveDate.raw: want null got \",\"",
      "includesText Receiving Remains from Another Funeral Home: null",
      "disclosure text not verbatim (D-basic-nondeclinable): This fee for our basic services and overhead will be added to the total cost of the funera"
     ]
@@ -5203,7 +5179,7 @@
    "set": "d",
    "key": "syn-08",
    "list": "syn-08",
-   "auditId": "b9a5a98b-0f37-46ee-9155-20fbc56546b5",
+   "auditId": "42e2335d-469b-4a03-99ca-593373caaf17",
    "status": "done",
    "error": null,
    "input": "images",
@@ -5363,8 +5339,8 @@
     }
    },
    "cost": {
-    "usd": 0.02998285,
-    "ms": 17229,
+    "usd": 0.03176165,
+    "ms": 16980,
     "complete": true
    },
    "extraction": {
@@ -5385,7 +5361,7 @@
    "set": "d",
    "key": "syn-09",
    "list": "syn-09",
-   "auditId": "9dcf73e1-bd3b-4c6b-8713-9a98841bcd9d",
+   "auditId": "e1f5ab17-bd24-4b97-b85c-dfd0222ade47",
    "status": "done",
    "error": null,
    "input": "images",
@@ -5550,8 +5526,8 @@
     }
    },
    "cost": {
-    "usd": 0.02629125,
-    "ms": 16066,
+    "usd": 0.0258436,
+    "ms": 13251,
     "complete": true
    },
    "extraction": {
@@ -5572,7 +5548,7 @@
    "set": "d",
    "key": "syn-10",
    "list": "syn-10",
-   "auditId": "0bcf1127-283b-4d89-afda-0215552c2818",
+   "auditId": "56b3ac52-3d85-4bd0-b19d-55259aaaac34",
    "status": "done",
    "error": null,
    "input": "images",
@@ -5721,8 +5697,8 @@
     }
    },
    "cost": {
-    "usd": 0.028094349999999997,
-    "ms": 16258,
+    "usd": 0.03142035,
+    "ms": 17104,
     "complete": true
    },
    "extraction": {
@@ -5731,12 +5707,13 @@
      "total": 94
     },
     "disclosures": {
-     "right": 8,
+     "right": 7,
      "total": 8
     },
     "misses": [
      "address: want \"5 Sotol Row Calder Wells, TX 79997 Funeral Establishment License No. 4F017\" got \"5 Sotol Row, Calder Wells, TX 79997\"",
-     "price Hearse: want Starting at $395 got price=null range=null"
+     "price Hearse: want Starting at $395 got price=null range=null",
+     "disclosure D-obc-list: want present"
     ]
    }
   },
@@ -5744,7 +5721,7 @@
    "set": "d",
    "key": "syn-11",
    "list": "syn-11",
-   "auditId": "a3510038-6a35-421e-8794-d27acefb5b10",
+   "auditId": "2c30b00d-654a-4e76-b272-3f3f681ede82",
    "status": "done",
    "error": null,
    "input": "images",
@@ -5899,8 +5876,8 @@
     }
    },
    "cost": {
-    "usd": 0.0274555,
-    "ms": 16513,
+    "usd": 0.0255731,
+    "ms": 13052,
     "complete": true
    },
    "extraction": {
@@ -5922,7 +5899,7 @@
    "set": "d",
    "key": "syn-12",
    "list": "syn-12",
-   "auditId": "74be3fe7-b780-4869-88dd-2f06acbcfba2",
+   "auditId": "ec2420d1-6943-42a8-8e6e-9df30542818b",
    "status": "done",
    "error": null,
    "input": "images",
@@ -6071,8 +6048,8 @@
     }
    },
    "cost": {
-    "usd": 0.0294423,
-    "ms": 20058,
+    "usd": 0.028175350000000002,
+    "ms": 17693,
     "complete": true
    },
    "extraction": {
@@ -6093,7 +6070,7 @@
    "set": "d",
    "key": "syn-13",
    "list": "syn-13",
-   "auditId": "ea50197c-50f6-4d68-ad0e-d8201003a82d",
+   "auditId": "6f5264bb-69a1-47cb-a645-702a939a7004",
    "status": "done",
    "error": null,
    "input": "images",
@@ -6242,8 +6219,8 @@
     }
    },
    "cost": {
-    "usd": 0.0283095,
-    "ms": 14186,
+    "usd": 0.0263761,
+    "ms": 13564,
     "complete": true
    },
    "extraction": {
@@ -6264,7 +6241,7 @@
    "set": "d",
    "key": "syn-14",
    "list": "syn-14",
-   "auditId": "ef6a66f3-2a2c-432a-b640-e14c5553f1e2",
+   "auditId": "24a9b820-e148-42bd-a681-4bf064723f13",
    "status": "done",
    "error": null,
    "input": "images",
@@ -6413,8 +6390,8 @@
     }
    },
    "cost": {
-    "usd": 0.02736775,
-    "ms": 13754,
+    "usd": 0.028808850000000004,
+    "ms": 16297,
     "complete": true
    },
    "extraction": {
@@ -6435,7 +6412,7 @@
    "set": "d",
    "key": "syn-15",
    "list": "syn-15",
-   "auditId": "0aa65b8d-ac37-4300-877e-543d5487a5b0",
+   "auditId": "1894ceb8-5553-4e51-afa1-3d52241fc5ae",
    "status": "done",
    "error": null,
    "input": "images",
@@ -6584,8 +6561,8 @@
     }
    },
    "cost": {
-    "usd": 0.028714000000000003,
-    "ms": 14342,
+    "usd": 0.02620035,
+    "ms": 16202,
     "complete": true
    },
    "extraction": {
@@ -6606,7 +6583,7 @@
    "set": "d",
    "key": "syn-16",
    "list": "syn-16",
-   "auditId": "3dd7207d-c513-4cca-a672-ea9891fe05d5",
+   "auditId": "4811d8d2-4afa-4bd9-8663-d2e747dea65e",
    "status": "done",
    "error": null,
    "input": "images",
@@ -6659,7 +6636,7 @@
       "TX-001": "not_applicable",
       "TX-002": "pass",
       "TX-003": "pass",
-      "TX-004": "not_applicable",
+      "TX-004": "pass",
       "TX-005": "not_applicable",
       "TX-006": "pass"
      },
@@ -6667,24 +6644,18 @@
      "counts": {
       "fail": 0,
       "review": 0,
-      "pass": 43,
-      "not_applicable": 6
+      "pass": 44,
+      "not_applicable": 5
      },
      "checksRun": 49,
      "notRun": [],
      "labels": {
       "compared": 49,
-      "agree": 48,
+      "agree": 49,
       "falseFail": [],
       "missedFail": [],
       "failToReview": [],
-      "other": [
-       {
-        "check": "TX-004",
-        "expected": "pass",
-        "got": "not_applicable"
-       }
-      ],
+      "other": [],
       "notRun": []
      }
     },
@@ -6736,7 +6707,7 @@
       "TX-001": "not_applicable",
       "TX-002": "pass",
       "TX-003": "pass",
-      "TX-004": "not_applicable",
+      "TX-004": "pass",
       "TX-005": "not_applicable",
       "TX-006": "pass"
      },
@@ -6744,31 +6715,25 @@
      "counts": {
       "fail": 0,
       "review": 0,
-      "pass": 43,
-      "not_applicable": 6
+      "pass": 44,
+      "not_applicable": 5
      },
      "checksRun": 49,
      "notRun": [],
      "labels": {
       "compared": 49,
-      "agree": 48,
+      "agree": 49,
       "falseFail": [],
       "missedFail": [],
       "failToReview": [],
-      "other": [
-       {
-        "check": "TX-004",
-        "expected": "pass",
-        "got": "not_applicable"
-       }
-      ],
+      "other": [],
       "notRun": []
      }
     }
    },
    "cost": {
-    "usd": 0.0288835,
-    "ms": 14925,
+    "usd": 0.030626600000000004,
+    "ms": 20890,
     "complete": true
    },
    "extraction": {
@@ -6789,7 +6754,7 @@
    "set": "d",
    "key": "syn-17",
    "list": "syn-17",
-   "auditId": "a2d0cf20-0d4e-4a49-a30c-65f7baa223e7",
+   "auditId": "5dd6a3c3-75db-4be6-bc30-5634d6682037",
    "status": "done",
    "error": null,
    "input": "images",
@@ -6938,8 +6903,8 @@
     }
    },
    "cost": {
-    "usd": 0.02897975,
-    "ms": 14534,
+    "usd": 0.026415100000000004,
+    "ms": 15756,
     "complete": true
    },
    "extraction": {
@@ -6958,7 +6923,7 @@
    "set": "e",
    "key": "ftc-template",
    "list": "ftc",
-   "auditId": "487a007d-a728-43bf-86f9-67c8a7aa6846",
+   "auditId": "d2a654ee-bc29-43ad-8018-f4973e2112df",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -7030,8 +6995,8 @@
     }
    },
    "cost": {
-    "usd": 0.02944045,
-    "ms": 14497,
+    "usd": 0.03557525,
+    "ms": 35934,
     "complete": true
    }
   },
@@ -10532,7 +10497,7 @@
    "set": "u",
    "key": "syn-01",
    "list": "syn-01",
-   "auditId": "f2606130-99b9-4c66-a64e-eb2e826011a4",
+   "auditId": "6c093c36-9406-450d-bf89-56fe42debf2d",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -10681,8 +10646,8 @@
     }
    },
    "cost": {
-    "usd": 0.029088499999999996,
-    "ms": 15245,
+    "usd": 0.02702195,
+    "ms": 16971,
     "complete": true
    },
    "extraction": {
@@ -10703,7 +10668,7 @@
    "set": "u",
    "key": "syn-02",
    "list": "syn-02",
-   "auditId": "7574ba06-c1a0-48d7-a2d9-ea26d555a475",
+   "auditId": "cdd6b506-924d-4310-9a3b-41dd5e91fdfb",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -10852,8 +10817,8 @@
     }
    },
    "cost": {
-    "usd": 0.0305565,
-    "ms": 16567,
+    "usd": 0.0298056,
+    "ms": 17809,
     "complete": true
    },
    "extraction": {
@@ -10874,7 +10839,7 @@
    "set": "u",
    "key": "syn-03",
    "list": "syn-03",
-   "auditId": "ec834c4a-24ad-472c-b4ea-49ed5d8a63a6",
+   "auditId": "29577559-d4ff-4495-ad13-7f1c85cf7216",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -11034,8 +10999,8 @@
     }
    },
    "cost": {
-    "usd": 0.0261306,
-    "ms": 14612,
+    "usd": 0.026743000000000003,
+    "ms": 16236,
     "complete": true
    },
    "extraction": {
@@ -11056,7 +11021,7 @@
    "set": "u",
    "key": "syn-04",
    "list": "syn-04",
-   "auditId": "b79bd7c2-7ae7-4c40-8208-1aea1bab5e2a",
+   "auditId": "45e019e9-9039-4fc7-b058-623f9983529f",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -11216,8 +11181,8 @@
     }
    },
    "cost": {
-    "usd": 0.02692575,
-    "ms": 15705,
+    "usd": 0.02552815,
+    "ms": 15754,
     "complete": true
    },
    "extraction": {
@@ -11238,7 +11203,7 @@
    "set": "u",
    "key": "syn-05",
    "list": "syn-05",
-   "auditId": "7e216674-ff65-48fc-aa2b-fbf4985d48fc",
+   "auditId": "0abacd3b-459c-40ba-a857-19de15cfd8ff",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -11398,8 +11363,8 @@
     }
    },
    "cost": {
-    "usd": 0.027376,
-    "ms": 15274,
+    "usd": 0.026896100000000003,
+    "ms": 17588,
     "complete": true
    },
    "extraction": {
@@ -11420,7 +11385,7 @@
    "set": "u",
    "key": "syn-06",
    "list": "syn-06",
-   "auditId": "00616a03-c52d-4d45-97ed-e498f2ccadb2",
+   "auditId": "e1f20662-686d-4954-bc44-512cca1378c3",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -11585,8 +11550,8 @@
     }
    },
    "cost": {
-    "usd": 0.027757,
-    "ms": 14200,
+    "usd": 0.027927350000000004,
+    "ms": 15647,
     "complete": true
    },
    "extraction": {
@@ -11607,7 +11572,7 @@
    "set": "u",
    "key": "syn-07",
    "list": "syn-07",
-   "auditId": "87d188ad-5bbb-40b5-b8af-a4db62c0d2b3",
+   "auditId": "210fd0e9-cb46-43fe-a603-7c0b7d12e7f6",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -11785,8 +11750,8 @@
     }
    },
    "cost": {
-    "usd": 0.0283925,
-    "ms": 17615,
+    "usd": 0.0290364,
+    "ms": 14132,
     "complete": true
    },
    "extraction": {
@@ -11800,7 +11765,7 @@
     },
     "misses": [
      "address: want \"Funeral Establishment License No. 4F017\" got null",
-     "effectiveDate.raw: want null got \"null\"",
+     "effectiveDate.raw: want null got \": null\"",
      "includesText Receiving Remains from Another Funeral Home: null"
     ]
    }
@@ -11809,7 +11774,7 @@
    "set": "u",
    "key": "syn-08",
    "list": "syn-08",
-   "auditId": "afde0986-3f7a-467a-9974-ef73673e144e",
+   "auditId": "181d5e5e-12d4-4d87-87fd-e5baf715d8ae",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -11969,8 +11934,8 @@
     }
    },
    "cost": {
-    "usd": 0.02750325,
-    "ms": 15274,
+    "usd": 0.0267054,
+    "ms": 16423,
     "complete": true
    },
    "extraction": {
@@ -11991,7 +11956,7 @@
    "set": "u",
    "key": "syn-09",
    "list": "syn-09",
-   "auditId": "ac8dc8a3-8f6d-4130-9036-f39aea2479e6",
+   "auditId": "404d9e74-3458-46ac-8dc2-07a04d2c2161",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -12156,8 +12121,8 @@
     }
    },
    "cost": {
-    "usd": 0.027868499999999997,
-    "ms": 16061,
+    "usd": 0.0264087,
+    "ms": 17854,
     "complete": true
    },
    "extraction": {
@@ -12178,7 +12143,7 @@
    "set": "u",
    "key": "syn-10",
    "list": "syn-10",
-   "auditId": "820e00f1-7ee5-41ea-ab2d-02e47f4a5df0",
+   "auditId": "33bd9b00-57e1-4704-941d-d30c11fe5d4a",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -12327,8 +12292,8 @@
     }
    },
    "cost": {
-    "usd": 0.030593099999999998,
-    "ms": 16247,
+    "usd": 0.0312271,
+    "ms": 16158,
     "complete": true
    },
    "extraction": {
@@ -12350,7 +12315,7 @@
    "set": "u",
    "key": "syn-11",
    "list": "syn-11",
-   "auditId": "13fcd1eb-0ef4-4e6b-847a-586b475d2fd5",
+   "auditId": "0e96e038-e5b1-4bdd-9f55-8b2a5d2943fe",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -12505,8 +12470,8 @@
     }
    },
    "cost": {
-    "usd": 0.027590999999999997,
-    "ms": 15711,
+    "usd": 0.02530615,
+    "ms": 14960,
     "complete": true
    },
    "extraction": {
@@ -12528,7 +12493,7 @@
    "set": "u",
    "key": "syn-12",
    "list": "syn-12",
-   "auditId": "011930b8-ec29-4658-a1c7-2da6a47887d2",
+   "auditId": "66c1829c-6255-4dd1-b83a-6463716b0455",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -12677,8 +12642,8 @@
     }
    },
    "cost": {
-    "usd": 0.029802749999999996,
-    "ms": 16393,
+    "usd": 0.02700075,
+    "ms": 15055,
     "complete": true
    },
    "extraction": {
@@ -12699,7 +12664,7 @@
    "set": "u",
    "key": "syn-13",
    "list": "syn-13",
-   "auditId": "ebc26140-fd88-4edd-85a1-d6029babac01",
+   "auditId": "96ca5130-59c2-4c8c-983e-94136ef1d81d",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -12848,8 +12813,8 @@
     }
    },
    "cost": {
-    "usd": 0.028539000000000002,
-    "ms": 15025,
+    "usd": 0.027549100000000003,
+    "ms": 14152,
     "complete": true
    },
    "extraction": {
@@ -12870,7 +12835,7 @@
    "set": "u",
    "key": "syn-14",
    "list": "syn-14",
-   "auditId": "92e6cb13-e2b0-4fd5-873b-5121ec328540",
+   "auditId": "7d1204b3-8118-4bc7-a789-a658759bc9b2",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -13019,8 +12984,8 @@
     }
    },
    "cost": {
-    "usd": 0.0239728,
-    "ms": 13240,
+    "usd": 0.028383850000000002,
+    "ms": 16274,
     "complete": true
    },
    "extraction": {
@@ -13041,7 +13006,7 @@
    "set": "u",
    "key": "syn-15",
    "list": "syn-15",
-   "auditId": "932bce75-c818-4b5d-a1ed-886337cb40d0",
+   "auditId": "ce9c570a-60b0-4f1a-ad67-05b79bbf70b3",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -13190,8 +13155,8 @@
     }
    },
    "cost": {
-    "usd": 0.0266657,
-    "ms": 14018,
+    "usd": 0.028415850000000006,
+    "ms": 15058,
     "complete": true
    },
    "extraction": {
@@ -13212,7 +13177,7 @@
    "set": "u",
    "key": "syn-16",
    "list": "syn-16",
-   "auditId": "c31160a6-e52a-476c-83c1-7fd0c6f341c4",
+   "auditId": "37f5aa08-2cf5-4645-8159-508210b0dd6f",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -13361,8 +13326,8 @@
     }
    },
    "cost": {
-    "usd": 0.03293825,
-    "ms": 18465,
+    "usd": 0.029952850000000003,
+    "ms": 17570,
     "complete": true
    },
    "extraction": {
@@ -13383,7 +13348,7 @@
    "set": "u",
    "key": "syn-17",
    "list": "syn-17",
-   "auditId": "751ae7bd-b587-4a53-8899-fcdbf2080ebf",
+   "auditId": "a7abe131-97a3-4c5a-af0e-40bb270ca89b",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -13428,7 +13393,7 @@
       "C-072": "pass",
       "C-073": "pass",
       "C-074": "pass",
-      "C-075": "pass",
+      "C-075": "review",
       "C-080": "not_applicable",
       "C-081": "pass",
       "C-082": "pass",
@@ -13443,8 +13408,8 @@
      "redactionAdjusted": [],
      "counts": {
       "fail": 0,
-      "review": 1,
-      "pass": 43,
+      "review": 2,
+      "pass": 42,
       "not_applicable": 5
      },
      "checksRun": 49,
@@ -13499,7 +13464,7 @@
       "C-072": "pass",
       "C-073": "pass",
       "C-074": "pass",
-      "C-075": "pass",
+      "C-075": "review",
       "C-080": "not_applicable",
       "C-081": "pass",
       "C-082": "pass",
@@ -13514,8 +13479,8 @@
      "redactionAdjusted": [],
      "counts": {
       "fail": 0,
-      "review": 1,
-      "pass": 43,
+      "review": 2,
+      "pass": 42,
       "not_applicable": 5
      },
      "checksRun": 49,
@@ -13532,8 +13497,8 @@
     }
    },
    "cost": {
-    "usd": 0.025058999999999998,
-    "ms": 12508,
+    "usd": 0.0302143,
+    "ms": 20274,
     "complete": true
    },
    "extraction": {
@@ -13552,7 +13517,7 @@
    "set": "v",
    "key": "ftc-template",
    "list": "ftc",
-   "auditId": "40ee49b5-0131-4388-8ced-30ee1c28d3d0",
+   "auditId": "31cb730c-99f8-4e74-93c3-216c5de2d093",
    "status": "done",
    "error": null,
    "input": "pdf",
@@ -13710,8 +13675,8 @@
     }
    },
    "cost": {
-    "usd": 0.0253865,
-    "ms": 13645,
+    "usd": 0.03210135,
+    "ms": 23064,
     "complete": true
    }
   }

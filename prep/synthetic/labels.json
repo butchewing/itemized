@@ -2422,7 +2422,7 @@
    "defects": [
     "TX-006"
    ],
-   "notes": "Itemized caskets name material and lining, so TX-005 passes; no license number, so TX-006 reviews.",
+   "notes": "Itemized caskets name material and lining, so TX-005 passes; no license number, so TX-006 reviews. The immediate burial option's cloth-covered wood casket is not among the three itemized caskets, so C-075 may review.",
    "checks": {
     "C-001": {
      "expected": "pass"
@@ -2539,7 +2539,10 @@
      "expected": "pass"
     },
     "C-075": {
-     "expected": "pass"
+     "expected": "pass",
+     "also_ok": [
+      "review"
+     ]
     },
     "C-080": {
      "expected": "not_applicable"

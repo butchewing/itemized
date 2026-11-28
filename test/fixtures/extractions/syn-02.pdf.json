@@ -25,6 +25,11 @@
    "page": 1
   },
   {
+   "id": "unknown",
+   "text": "within a 25 mile radius; beyond this radius we charge $3.50 per mile",
+   "page": 1
+  },
+  {
    "id": "D-obc-legal",
    "text": "In most areas of the country, state or local law does not require that you buy a container to surround the casket in the grave. However, many cemeteries require that you have such a container so that the grave will not sink in. Either a grave liner or a burial vault will satisfy these requirements.",
    "page": 2
@@ -32,6 +37,11 @@
   {
    "id": "D-alt-container",
    "text": "If you want to arrange a direct cremation, you can use an alternative container. Alternative containers encase the body and can be made of materials like fiberboard or composition materials (with or without an outside covering). The containers we provide are a fiberboard container or an unfinished wood box.",
+   "page": 2
+  },
+  {
+   "id": "unknown",
+   "text": "Synthetic test document. Fictional provider. Itemized eval set syn-02.",
    "page": 2
   }
  ],

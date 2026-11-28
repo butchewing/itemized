@@ -25,6 +25,11 @@
    "page": 1
   },
   {
+   "id": "unknown",
+   "text": "within a 25 mile radius; beyond this radius we charge $3.50 per mile",
+   "page": 1
+  },
+  {
    "id": "D-casket-list",
    "text": "A complete price list will be provided at the funeral home.",
    "page": 1
@@ -47,6 +52,16 @@
   {
    "id": "unknown",
    "text": "Please note: state law requires embalming before any cremation performed by our firm.",
+   "page": 2
+  },
+  {
+   "id": "unknown",
+   "text": "Includes basic services, embalming, viewing, funeral ceremony, hearse, and a 20 gauge steel casket. Each item is also available separately at the prices above.",
+   "page": 2
+  },
+  {
+   "id": "unknown",
+   "text": "Synthetic test document. Fictional provider. Itemized eval set syn-10.",
    "page": 2
   }
  ],

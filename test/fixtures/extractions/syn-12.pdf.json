@@ -20,6 +20,11 @@
    "page": 1
   },
   {
+   "id": "unknown",
+   "text": "within a 25 mile radius; beyond this radius we charge $3.50 per mile",
+   "page": 1
+  },
+  {
    "id": "D-basic-in-casket",
    "text": "Please note that a fee of $2,195 for the use of our basic services and overhead is included in the price of our caskets. This same fee shall be added to the total cost of your funeral arrangements if you provide the casket. Our services include conducting the arrangements conference; planning the funeral; shelter of remains; preparing and filing of necessary notices; obtaining necessary authorizations and permits; coordinating with the cemetery, crematory, or other third parties.",
    "page": 1
@@ -32,6 +37,11 @@
   {
    "id": "D-alt-container",
    "text": "If you want to arrange a direct cremation, you can use an alternative container. Alternative containers encase the body and can be made of materials like fiberboard or composition materials (with or without an outside covering). The containers we provide are a fiberboard container or an unfinished wood box.",
+   "page": 2
+  },
+  {
+   "id": "unknown",
+   "text": "Synthetic test document. Fictional provider. Itemized eval set syn-12.",
    "page": 2
   }
  ],

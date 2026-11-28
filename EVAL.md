@@ -6,22 +6,22 @@ Produced by `npm run eval` (`test/eval/run.mjs`). Machine-readable results for t
 
 | Set | Model | n | Fields | Disclosures | Verdict agreement | False fails | Missed fails | Fail to review | Review rate | Checks not run | Cost per review, mean / p90 | Model time per review, mean / p90 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| a. Synthetic PDFs | Muse Spark 1.3 (Meta Model API) | 17 | 1533/1549 | 135/136 | 825/827 (99.8%) | 0 | 0 | 1 | 2.2% | 0 | $0.0339 / $0.0377 | 20.9 s / 30.2 s |
-| b. Synthetic photos | Muse Spark 1.3 (Meta Model API) | 4 | 340/356 | 32/32 | 190/196 (96.9%) | 0 | 0 | 5 | 8.2% | 0 | $0.0383 / $0.0400 | 21.5 s / 23.4 s |
-| c. Synthetic photos | Muse Spark Open (Cloudflare, served by Fireworks) | 4 | 337/356 | 32/32 | 190/196 (96.9%) | 0 | 0 | 5 | 8.2% | 0 | $0.0330 / $0.0364 | 15.7 s / 18.2 s |
-| d. Synthetic PDFs as page images | Muse Spark Open (Cloudflare, served by Fireworks) | 17 | 1530/1549 | 135/136 | 807/827 (97.6%) | 0 | 1 | 17 | 4.1% | 0 | $0.0278 / $0.0294 | 15.2 s / 17.2 s |
-| d. Same extraction, PDF rules (diagnostic) | Muse Spark Open (Cloudflare, served by Fireworks) | 17 | 1530/1549 | 135/136 | 823/827 (99.5%) | 0 | 1 | 1 | 2.2% | 0 | $0.0278 / $0.0294 | 15.2 s / 17.2 s |
-| e. FTC Sample 1 template | Muse Spark 1.3 (Meta Model API) | 1 | n/a | n/a | 43/43 (100.0%) | 0 | 0 | 0 | 7.0% | 0 | $0.0294 / $0.0294 | 14.5 s / 14.5 s |
+| a. Synthetic PDFs | Muse Spark 1.3 (Meta Model API) | 17 | 1532/1549 | 135/136 | 824/827 (99.6%) | 0 | 0 | 2 | 2.3% | 0 | $0.0346 / $0.0389 | 52.8 s / 101.5 s |
+| b. Synthetic photos | Muse Spark 1.3 (Meta Model API) | 4 | 345/356 | 32/32 | 191/196 (97.4%) | 0 | 0 | 5 | 7.7% | 0 | $0.0382 / $0.0396 | 25.3 s / 27.5 s |
+| c. Synthetic photos | Muse Spark Open (Cloudflare, served by Fireworks) | 4 | 341/356 | 32/32 | 190/196 (96.9%) | 0 | 0 | 5 | 8.2% | 0 | $0.0312 / $0.0324 | 16.8 s / 17.7 s |
+| d. Synthetic PDFs as page images | Muse Spark Open (Cloudflare, served by Fireworks) | 17 | 1530/1549 | 134/136 | 808/827 (97.7%) | 0 | 0 | 18 | 4.2% | 0 | $0.0285 / $0.0318 | 16.1 s / 20.1 s |
+| d. Same extraction, PDF rules (diagnostic) | Muse Spark Open (Cloudflare, served by Fireworks) | 17 | 1530/1549 | 134/136 | 824/827 (99.6%) | 0 | 0 | 2 | 2.3% | 0 | $0.0285 / $0.0318 | 16.1 s / 20.1 s |
+| e. FTC Sample 1 template | Muse Spark 1.3 (Meta Model API) | 1 | n/a | n/a | 43/43 (100.0%) | 0 | 0 | 0 | 7.0% | 0 | $0.0356 / $0.0356 | 35.9 s / 35.9 s |
 | g. Synthetic PDFs | Claude Sonnet 5.5 (Anthropic API) | 12 | 1088/1088 | 95/96 | 554/560 (98.9%) | 0 | 0 | 0 | 2.0% | 0 | $0.0618 / $0.0647 | 18.1 s / 20.0 s |
 | h. Synthetic photos | Claude Sonnet 5.5 (Anthropic API) | 4 | 355/356 | 32/32 | 182/188 (96.8%) | 0 | 0 | 5 | 5.9% | 0 | $0.0689 / $0.0726 | 18.5 s / 20.0 s |
 | i. FTC Sample 1 template | Claude Sonnet 5.5 (Anthropic API) | 1 | n/a | n/a | 43/43 (100.0%) | 0 | 0 | 0 | 7.0% | 0 | $0.0616 / $0.0616 | 19.9 s / 19.9 s |
 | j. Synthetic PDFs | Claude Haiku 5.5 (Anthropic API) | 12 | 1087/1088 | 94/96 | 556/560 (99.3%) | 0 | 0 | 1 | 2.5% | 0 | $0.0038 / $0.0043 | 19.2 s / 22.9 s |
 | k. Synthetic photos | Claude Haiku 5.5 (Anthropic API) | 4 | 292/356 | 31/32 | 171/188 (91.0%) | 0 | 0 | 5 | 9.0% | 0 | $0.0054 / $0.0063 | 28.5 s / 36.4 s |
 | l. FTC Sample 1 template | Claude Haiku 5.5 (Anthropic API) | 1 | n/a | n/a | 42/43 (97.7%) | 0 | 0 | 0 | 9.3% | 0 | $0.0049 / $0.0049 | 27.4 s / 27.4 s |
-| u. Synthetic PDFs rendered by the Worker, photo rule | Muse Spark Open (Cloudflare, served by Fireworks) | 17 | 1530/1549 | 135/136 | 808/827 (97.7%) | 0 | 1 | 17 | 4.1% | 0 | $0.0280 / $0.0306 | 15.4 s / 17.6 s |
-| u. Same, PDF rules (the product's choice for these 2-page lists) | Muse Spark Open (Cloudflare, served by Fireworks) | 17 | 1530/1549 | 135/136 | 824/827 (99.6%) | 0 | 1 | 1 | 2.2% | 0 | $0.0280 / $0.0306 | 15.4 s / 17.6 s |
-| v. FTC template rendered by the Worker, photo rule | Muse Spark Open (Cloudflare, served by Fireworks) | 1 | n/a | n/a | 39/43 (90.7%) | 0 | 0 | 4 | 16.3% | 0 | $0.0254 / $0.0254 | 13.6 s / 13.6 s |
-| v. Same, PDF rules (the product's choice) | Muse Spark Open (Cloudflare, served by Fireworks) | 1 | n/a | n/a | 43/43 (100.0%) | 0 | 0 | 0 | 7.0% | 0 | $0.0254 / $0.0254 | 13.6 s / 13.6 s |
+| u. Synthetic PDFs rendered by the Worker, photo rule | Muse Spark Open (Cloudflare, served by Fireworks) | 17 | 1530/1549 | 135/136 | 808/827 (97.7%) | 0 | 1 | 17 | 4.2% | 0 | $0.0279 / $0.0302 | 16.3 s / 17.9 s |
+| u. Same, PDF rules (the product's choice for these 2-page lists) | Muse Spark Open (Cloudflare, served by Fireworks) | 17 | 1530/1549 | 135/136 | 824/827 (99.6%) | 0 | 1 | 1 | 2.3% | 0 | $0.0279 / $0.0302 | 16.3 s / 17.9 s |
+| v. FTC template rendered by the Worker, photo rule | Muse Spark Open (Cloudflare, served by Fireworks) | 1 | n/a | n/a | 39/43 (90.7%) | 0 | 0 | 4 | 16.3% | 0 | $0.0321 / $0.0321 | 23.1 s / 23.1 s |
+| v. Same, PDF rules (the product's choice) | Muse Spark Open (Cloudflare, served by Fireworks) | 1 | n/a | n/a | 43/43 (100.0%) | 0 | 0 | 0 | 7.0% | 0 | $0.0321 / $0.0321 | 23.1 s / 23.1 s |
 
 ## Real price lists (aggregates only)
 
@@ -30,17 +30,17 @@ Produced by `npm run eval` (`test/eval/run.mjs`). Machine-readable results for t
 | Measure | Value |
 |---|---|
 | Lists run | 12 |
-| Verdicts (fail / review / pass / not applicable) | 0 / 99 / 363 / 54 |
+| Verdicts (fail / review / pass / not applicable) | 0 / 92 / 371 / 53 |
 | Fails per list, mean | 0.0 |
-| Review rate | 19.2% |
+| Review rate | 17.8% |
 | Checks not run | 0 |
 | Name, address or phone checks counted as pass because the element was redacted | 30 |
 | Hand-labeled list: verdict agreement | 39/43 |
 | Hand-labeled list: false fails / missed fails / fail to review | 0 / 0 / 4 |
-| Same extractions under the PDF rules (diagnostic): fails, and lists with at least one | 19, 6 of 12 |
+| Same extractions under the PDF rules (diagnostic): fails, and lists with at least one | 20, 7 of 12 |
 | Hand-labeled list under the PDF rules: agreement; false fails / missed fails | 41/43; 0 / 0 |
-| Cost per review, mean / p90 | $0.0729 / $0.1083 |
-| Model time per review, mean / p90 | 36.0 s / 53.8 s |
+| Cost per review, mean / p90 | $0.0753 / $0.1078 |
+| Model time per review, mean / p90 | 45.0 s / 65.5 s |
 
 ## Run-to-run variance
 
@@ -68,6 +68,7 @@ The variance runs are repeated with `node test/eval/extraction-variance.mjs --li
 
 a. Synthetic PDFs, meta-api:
 - syn-07 C-060 (fail to review: expected fail, got review)
+- syn-14 TX-001 (fail to review: expected fail, got review)
 - syn-07 C-061 (other: expected pass, got review)
 
 b. Synthetic photos, meta-api:
@@ -76,7 +77,6 @@ b. Synthetic photos, meta-api:
 - syn-09 C-022 (fail to review: expected fail, got review)
 - syn-09 C-042 (fail to review: expected fail, got review)
 - syn-09 C-052 (fail to review: expected fail, got review)
-- syn-03 C-007 (other: expected pass, got review)
 
 c. Synthetic photos, muse-open:
 - syn-03 C-030 (fail to review: expected fail, got review)
@@ -87,7 +87,6 @@ c. Synthetic photos, muse-open:
 - syn-03 C-007 (other: expected pass, got review)
 
 d. Synthetic PDFs as page images, muse-open:
-- syn-07 C-060 (missed fail: expected fail, got pass)
 - syn-03 C-030 (fail to review: expected fail, got review)
 - syn-03 C-041 (fail to review: expected fail, got review)
 - syn-04 C-020 (fail to review: expected fail, got review)
@@ -99,6 +98,7 @@ d. Synthetic PDFs as page images, muse-open:
 - syn-06 C-073 (fail to review: expected fail, got review)
 - syn-07 C-003 (fail to review: expected fail, got review)
 - syn-07 C-005 (fail to review: expected fail, got review)
+- syn-07 C-060 (fail to review: expected fail, got review)
 - syn-08 C-061 (fail to review: expected fail, got review)
 - syn-08 C-070 (fail to review: expected fail, got review)
 - syn-09 C-022 (fail to review: expected fail, got review)
@@ -106,13 +106,11 @@ d. Synthetic PDFs as page images, muse-open:
 - syn-09 C-052 (fail to review: expected fail, got review)
 - syn-11 C-004 (fail to review: expected fail, got review)
 - syn-07 C-061 (other: expected pass, got review)
-- syn-16 TX-004 (other: expected pass, got not_applicable)
 
 d. Same extraction, PDF rules (diagnostic), muse-open:
-- syn-07 C-060 (missed fail: expected fail, got pass)
 - syn-07 C-005 (fail to review: expected fail, got review)
+- syn-07 C-060 (fail to review: expected fail, got review)
 - syn-07 C-061 (other: expected pass, got review)
-- syn-16 TX-004 (other: expected pass, got not_applicable)
 
 e. FTC Sample 1 template, meta-api: none.
 
@@ -228,4 +226,4 @@ node test/eval/run.mjs --sets a,b,c,d,e
 
 Spend is capped per run and provider: $1 on Muse Spark 1.3 (Meta Model API), $4 on Muse Spark Open (Cloudflare, served by Fireworks), $1 on Gemma 4 26B (Cloudflare-hosted), $1 on Llama 4 Scout (Cloudflare-hosted), $2 on Qwen 3.8 27B (Cloudflare-hosted), $2 on Mistral Large 4 (Ollama Cloud), $7 on Claude Sonnet 5.5 (Anthropic API), $3 on Claude Haiku 5.5 (Anthropic API) (override with `--cap-<provider>`). Set f needs the private corpus, so leave it out of `--sets` elsewhere.
 
-The last run (sets on Muse Spark Open (Cloudflare, served by Fireworks)) spent $0.1090 on Muse Spark Open (Cloudflare, served by Fireworks).
+The last run (sets on Muse Spark 1.3 (Meta Model API), sets on Muse Spark Open (Cloudflare, served by Fireworks)) spent $0.7759 on Muse Spark 1.3 (Meta Model API), $1.0609 on Muse Spark Open (Cloudflare, served by Fireworks).

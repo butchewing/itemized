@@ -3,7 +3,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "D-selection is on page 1 and itemized prices begin on page 1, so the disclosure is on the same page as the prices it accompanies.",
+   "explanation": "D-selection is on page 1 and itemized prices begin on page 1, so same-page placement counts as correct.",
    "id": "C-011",
    "page": null,
    "quote": null
@@ -11,7 +11,7 @@
   {
    "applies": false,
    "concern": false,
-   "explanation": "The list uses the built-in basic-services fee option with no separate basic services line item, so there is no basic-services includesText to evaluate.",
+   "explanation": "No separate basic-services line price appears; the fee is disclosed as included in casket prices, so the includesText adequacy test does not apply.",
    "id": "C-021",
    "page": null,
    "quote": null
@@ -19,7 +19,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No second mandatory fee for services, facilities or overhead appears; the only basic-services fee described is the $2,195 fee in the casket-price notice.",
+   "explanation": "No additional mandatory staff, facilities, handling or overhead fee is printed; only the $2,195 basic-services fee is described.",
    "id": "C-025",
    "page": null,
    "quote": null
@@ -27,7 +27,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "D-embalming is on page 1 and the Embalming $795 price is on page 1, so it is on the same page as the price.",
+   "explanation": "D-embalming is on page 1 and the Embalming $795 price is on page 1, so same-page placement counts as correct.",
    "id": "C-031",
    "page": null,
    "quote": null
@@ -35,7 +35,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No text states embalming is required for direct cremation, immediate burial, or closed-casket service; the embalming disclosure states embalming is usually not required.",
+   "explanation": "No text states embalming is required for direct cremation, immediate burial, or closed-casket service; only the permitted viewing example is given.",
    "id": "C-032",
    "page": null,
    "quote": null
@@ -43,7 +43,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "D-alt-container is on page 2 and the direct cremation $1,595 to $1,945 range is on page 2, so it is on the same page.",
+   "explanation": "D-alt-container is on page 2 and the direct cremation $1,595 to $1,945 range is on page 2, so same-page placement counts as correct.",
    "id": "C-045",
    "page": null,
    "quote": null
@@ -51,7 +51,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "Direct cremation is offered with purchaser-provided container, fiberboard container, and wood box options, with no statement that a casket is required.",
+   "explanation": "Direct cremation is offered with purchaser-provided container and alternative-container options; no text says a casket is required.",
    "id": "C-046",
    "page": null,
    "quote": null
@@ -59,7 +59,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "The direct cremation includesText lists removal, transportation and authorizations, but no cash-advance list is shown billing a separate crematory fee.",
+   "explanation": "The direct cremation description is given but no separate crematory cash-advance charge is listed to create a double-billing ambiguity.",
    "id": "C-047",
    "page": null,
    "quote": null
@@ -67,7 +67,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "Forwarding, receiving, direct cremation and immediate burial each have itemized prices, and no goods or services are shown offered only inside a package or description.",
+   "explanation": "Forwarding, receiving, direct cremation and immediate burial all have itemized prices, and no other offered good or service lacks its own price.",
    "id": "C-075",
    "page": null,
    "quote": null
@@ -75,7 +75,7 @@
   {
    "applies": false,
    "concern": false,
-   "explanation": "The list contains required single-price items for forwarding, receiving, direct cremation and immediate burial but no optional combination package sold at one price.",
+   "explanation": "No optional combination package is offered; forwarding, receiving, direct cremation and immediate burial are not treated as packages.",
    "id": "C-080",
    "page": null,
    "quote": null
@@ -83,7 +83,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No text asserts that law, a cemetery or a crematory requires a purchase; the only law-related statements are the prescribed not-required disclosures.",
+   "explanation": "No text asserts a purchase is required by law, cemetery or crematory beyond the prescribed disclosure wording, which is not a concern.",
    "id": "C-081",
    "page": null,
    "quote": null
@@ -91,7 +91,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No text claims goods or services delay decomposition long-term or protect the body from gravesite substances.",
+   "explanation": "No text claims goods or services delay decomposition long-term or protect from gravesite substances.",
    "id": "C-082",
    "page": null,
    "quote": null
@@ -99,7 +99,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No other wording undercuts a required disclosure, and the required disclosures use the prescribed wording.",
+   "explanation": "No other wording undercuts a required disclosure, and disclosures appear in clear prescribed form.",
    "id": "C-083",
    "page": null,
    "quote": null
