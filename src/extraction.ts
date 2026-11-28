@@ -2,7 +2,7 @@ import ruleset from '../prep/rules/ftc-453@2026.1.json';
 
 // Bump on any change to the prompt, the schema or how a read is chosen: it is part of the extraction cache key.
 // extract-3: the same prompt as extract-2, plus the re-read guard in pipeline.ts.
-export const PROMPT_VERSION = 'extract-4';
+export const PROMPT_VERSION = 'extract-5';
 
 export const REQUIRED_ITEM_IDS = [
   'forwarding',
@@ -123,7 +123,7 @@ Rules:
 - "items" has one entry per priced or named line item, in document order, including sub-options (such as "A. Direct cremation with container provided by the purchaser") and other merchandise. Sub-options use the category of the item they belong to. Items not matching a required category use "other". "includesText" is the verbatim "Our services include..." or "Our charge includes..." paragraph attached to the item, else null.
 - Required item categories:
 ${itemGuide}
-- "disclosures" has one entry per block of explanatory or notice text on the list (not item descriptions). "text" is the full block verbatim. Set "id" to the disclosure it most closely corresponds to when its meaning matches, otherwise "unknown". Even if the wording differs from the typical wording, still transcribe it verbatim. Known disclosures:
+- "disclosures" has one entry per block of explanatory or notice text on the list (not item descriptions). That includes small print: footnotes, one-line notes under a section or a price, payment terms, notes about insurance or assignments, statements about the provider's own facilities, and footer lines. Do not skip a line because it is short, small or set apart. "text" is the full block verbatim. Set "id" to the disclosure it most closely corresponds to when its meaning matches, otherwise "unknown". Even if the wording differs from the typical wording, still transcribe it verbatim. Known disclosures:
 ${disclosureGuide}
 - "page" is the 1-based page of the document where the entry appears. A single photo is page 1.
 - The document may be a photo: rotated, angled or partly cropped. Read each price with its own row. If text is unreadable, leave it out rather than guess.`;

@@ -3,7 +3,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "D-selection is on page 1 and itemized prices are also on page 1, which counts as placed correctly.",
+   "explanation": "D-selection is on page 1 and itemized prices are also on page 1, which counts as correctly placed.",
    "id": "C-011",
    "page": null,
    "quote": null
@@ -11,7 +11,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "The basic services includesText names arrangements conference, notices, shelter of remains, permits and coordination with cemetery, crematory or other third parties.",
+   "explanation": "The includesText lists arrangements conference, shelter of remains, notices, authorizations and permits, and coordination with cemetery, crematory or third parties.",
    "id": "C-021",
    "page": null,
    "quote": null
@@ -19,7 +19,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No second mandatory fee for services, facilities or overhead appears in the item labels or text.",
+   "explanation": "No second mandatory fee for services, facilities or overhead appears; only Basic Services of Funeral Director and Staff and Overhead is non-declinable.",
    "id": "C-025",
    "page": null,
    "quote": null
@@ -27,7 +27,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "D-embalming is on page 1 and the embalming price is also on page 1, which counts as placed correctly.",
+   "explanation": "D-embalming is on page 1 and the $795 embalming price is also on page 1, which counts as in immediate conjunction.",
    "id": "C-031",
    "page": null,
    "quote": null
@@ -35,7 +35,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No text states that embalming is required for direct cremation, immediate burial, or closed-casket service without viewing.",
+   "explanation": "No text states embalming is required for direct cremation, immediate burial, or closed-casket funeral; only the required embalming disclosure appears.",
    "id": "C-032",
    "page": null,
    "quote": null
@@ -43,7 +43,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "D-alt-container is on page 2 and the direct cremation price range is also on page 2, which counts as placed correctly.",
+   "explanation": "D-alt-container is on page 2 and the direct cremation range $1,595 to $1,945 is also on page 2, which counts as correctly placed.",
    "id": "C-045",
    "page": null,
    "quote": null
@@ -51,7 +51,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "Direct cremation is offered with purchaser-provided container and alternative container options, with no statement that a casket is required.",
+   "explanation": "Direct cremation is offered with purchaser-provided container and alternative containers; no text says a casket is required.",
    "id": "C-046",
    "page": null,
    "quote": null
@@ -59,7 +59,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "The direct cremation description mentions cremation but no separate crematory cash-advance charge is listed, so no double-billing is shown.",
+   "explanation": "Direct cremation includes cremation in its description and no crematory fee is listed separately as a cash advance, so no double-billing appears.",
    "id": "C-047",
    "page": null,
    "quote": null
@@ -67,7 +67,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "Forwarding, receiving, direct cremation and immediate burial each have their own priced lines, and no goods or services are mentioned only inside a package or description.",
+   "explanation": "Forwarding, receiving, direct cremation and immediate burial all have itemized prices, and the only unpriced line has its own line, which is not a concern for this check.",
    "id": "C-075",
    "page": null,
    "quote": null
@@ -83,7 +83,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No text asserts that law, a cemetery or a crematory requires a purchase beyond the prescribed disclosure wording.",
+   "explanation": "No assertion that a purchase is required by law, cemetery or crematory appears apart from the prescribed disclosure wording.",
    "id": "C-081",
    "page": null,
    "quote": null
@@ -91,7 +91,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No claim about delaying decomposition long-term or protecting the body from gravesite substances appears.",
+   "explanation": "No claims about delaying decomposition long-term or protecting the body from gravesite substances appear.",
    "id": "C-082",
    "page": null,
    "quote": null
@@ -99,7 +99,7 @@
   {
    "applies": true,
    "concern": false,
-   "explanation": "No other wording undercuts a required disclosure, and no disclosure is shown printed in a hard-to-notice manner.",
+   "explanation": "No other wording undercuts a required disclosure and no disclosure is shown as hard to notice.",
    "id": "C-083",
    "page": null,
    "quote": null

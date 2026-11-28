@@ -25,9 +25,9 @@
    "page": 1
   },
   {
-   "id": "D-alt-container",
-   "text": "If you want to arrange a direct cremation, you can use an alternative container. Alternative containers encase the body and can be made of materials like fiberboard or composition materials (with or without an outside covering). The containers we provide are a fiberboard container or an unfinished wood box.",
-   "page": 2
+   "id": "unknown",
+   "text": "within a 25 mile radius; beyond this radius we charge $3.50 per mile",
+   "page": 1
   },
   {
    "id": "D-casket-list",
@@ -40,6 +40,11 @@
    "page": 1
   },
   {
+   "id": "D-alt-container",
+   "text": "If you want to arrange a direct cremation, you can use an alternative container. Alternative containers encase the body and can be made of materials like fiberboard or composition materials (with or without an outside covering). The containers we provide are a fiberboard container or an unfinished wood box.",
+   "page": 2
+  },
+  {
    "id": "unknown",
    "text": "Cremations are performed at our own on-site crematory.",
    "page": 2
@@ -47,6 +52,11 @@
   {
    "id": "unknown",
    "text": "We accept assignment of life insurance policies toward funeral charges. Payment is due before services unless an assignment is accepted.",
+   "page": 2
+  },
+  {
+   "id": "unknown",
+   "text": "Synthetic test document. Fictional provider. Itemized eval set syn-15.",
    "page": 2
   }
  ],
