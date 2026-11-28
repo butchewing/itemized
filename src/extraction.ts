@@ -182,8 +182,11 @@ export function parseExtraction(json: unknown): GplExtraction {
     }),
     items: arr(o.items, 'items').map((raw, i) => {
       const it = obj(raw, `items[${i}]`);
-      const range = it.priceRange === null ? null : arr(it.priceRange, `items[${i}].priceRange`);
-      if (range && range.length !== 2) throw new ExtractionError(`items[${i}].priceRange: expected 2 numbers`);
+      const bounds = it.priceRange === null ? null : arr(it.priceRange, `items[${i}].priceRange`);
+      if (bounds && bounds.length !== 2) throw new ExtractionError(`items[${i}].priceRange: expected 2 numbers`);
+      // A bound the model could not read comes back null. Drop the range rather than the whole read;
+      // priceText still carries what is printed.
+      const range = bounds && bounds.every((b) => b !== null) ? bounds : null;
       return {
         category: oneOf(it.category, [...REQUIRED_ITEM_IDS, 'other'], `items[${i}].category`),
         label: str(it.label, `items[${i}].label`),

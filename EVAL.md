@@ -25,22 +25,22 @@ Produced by `npm run eval` (`test/eval/run.mjs`). Machine-readable results for t
 
 ## Real price lists (aggregates only)
 
-11 redacted real General Price Lists ran on Muse Spark Open (Cloudflare, served by Fireworks), as page images. A list with more pages than the provider takes in one request (8 images) is read in batches of pages and merged. No real list was sent to the Meta Model API or to any other provider.
+12 redacted real General Price Lists ran on Muse Spark Open (Cloudflare, served by Fireworks), as page images. A list with more pages than the provider takes in one request (8 images) is read in batches of pages and merged. No real list was sent to the Meta Model API or to any other provider.
 
 | Measure | Value |
 |---|---|
-| Lists run | 11 |
-| Verdicts (fail / review / pass / not applicable) | 0 / 93 / 328 / 52 |
+| Lists run | 12 |
+| Verdicts (fail / review / pass / not applicable) | 0 / 99 / 363 / 54 |
 | Fails per list, mean | 0.0 |
-| Review rate | 19.7% |
+| Review rate | 19.2% |
 | Checks not run | 0 |
-| Name, address or phone checks counted as pass because the element was redacted | 27 |
+| Name, address or phone checks counted as pass because the element was redacted | 30 |
 | Hand-labeled list: verdict agreement | 39/43 |
 | Hand-labeled list: false fails / missed fails / fail to review | 0 / 0 / 4 |
-| Same extractions under the PDF rules (diagnostic): fails, and lists with at least one | 17, 5 of 11 |
+| Same extractions under the PDF rules (diagnostic): fails, and lists with at least one | 19, 6 of 12 |
 | Hand-labeled list under the PDF rules: agreement; false fails / missed fails | 41/43; 0 / 0 |
-| Cost per review, mean / p90 | $0.0696 / $0.0915 |
-| Model time per review, mean / p90 | 34.7 s / 53.8 s |
+| Cost per review, mean / p90 | $0.0729 / $0.1083 |
+| Model time per review, mean / p90 | 36.0 s / 53.8 s |
 
 ## Run-to-run variance
 
@@ -228,4 +228,4 @@ node test/eval/run.mjs --sets a,b,c,d,e
 
 Spend is capped per run and provider: $1 on Muse Spark 1.3 (Meta Model API), $4 on Muse Spark Open (Cloudflare, served by Fireworks), $1 on Gemma 4 26B (Cloudflare-hosted), $1 on Llama 4 Scout (Cloudflare-hosted), $2 on Qwen 3.8 27B (Cloudflare-hosted), $2 on Mistral Large 4 (Ollama Cloud), $7 on Claude Sonnet 5.5 (Anthropic API), $3 on Claude Haiku 5.5 (Anthropic API) (override with `--cap-<provider>`). Set f needs the private corpus, so leave it out of `--sets` elsewhere.
 
-The last run (sets on Muse Spark Open (Cloudflare, served by Fireworks)) spent $0.3300 on Muse Spark Open (Cloudflare, served by Fireworks).
+The last run (sets on Muse Spark Open (Cloudflare, served by Fireworks)) spent $0.1090 on Muse Spark Open (Cloudflare, served by Fireworks).
