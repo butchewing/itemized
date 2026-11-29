@@ -1,0 +1,30 @@
+{
+  "id": "oh-4717",
+  "version": "2026.1",
+  "title": "Ohio General Price List checks (Ohio Revised Code Ch. 4717, OAC 4717-8-01)",
+  "scope": "Ohio providers only: run when the funeral home is in Ohio (the state chosen at upload, or else the list's address). Ohio adopts the FTC Funeral Rule (OAC 4717-8-01(D)), so the federal checks (ftc-453) carry Ohio's price-list requirements; this ruleset adds only where Ohio law changes how a federal disclosure reads.",
+  "status": "draft, not legal advice",
+  "source": {
+    "statute": "Ohio Revised Code Ch. 4717, codes.ohio.gov, exported 2026-11-29",
+    "rules": "Ohio Administrative Code Ch. 4717, codes.ohio.gov, exported 2026-11-29",
+    "decisions": "Butch, 2026-11-29"
+  },
+  "basis_values": {
+    "statute": "Requirement stated in the Ohio Revised Code; the check cites the section."
+  },
+  "sections": "Each check lists the ids of the sections of Ohio law it rests on: us-oh/orc/<section>, us-oh/oac/<rule>.",
+  "checks": [
+    {
+      "id": "OH-001",
+      "title": "Embalming statement keeps \"Except in certain special cases\"",
+      "cite": "Ohio Rev. Code §4717.13(A)(10); 16 CFR 453.3(a)(2)(ii)",
+      "sections": ["us-oh/orc/4717.13"],
+      "basis": "statute",
+      "engine": "deterministic",
+      "on_violation": "review",
+      "applies_when": "the list carries the federal embalming statement",
+      "test": "the statement begins \"Except in certain special cases, embalming is not required by law\"",
+      "plain": "The federal Funeral Rule lets a funeral home leave out the words \"Except in certain special cases\" only where state law never requires embalming. Ohio law requires a body to be embalmed or refrigerated after 48 hours, so an Ohio list should keep those words. A person should confirm."
+    }
+  ]
+}

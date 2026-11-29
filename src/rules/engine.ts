@@ -3,6 +3,7 @@ import { CHECKS, type CheckContext, type DeterministicCheckId } from './checks';
 import { evaluateConditions, type Matches } from './conditions';
 import { semanticOutcome, type SemanticCheckId, type SemanticResults } from './semantic';
 import { runFloridaChecks } from './florida';
+import { runOhioChecks } from './ohio';
 import { jurisdictionOf, STATE_RULESETS } from './states';
 import { isCrematoryNotice, runTexasChecks } from './texas';
 import { buildCorpus, matchCompleteList, matchDisclosure } from './text';
@@ -10,7 +11,7 @@ import { VERDICTS, type Finding, type Outcome, type Report, type Ruleset, type R
 
 // `semantic` is null or absent when the model step was skipped or failed; those checks go to notRun.
 // Bump on any change to how checks map to verdicts: it is part of the reuse key, so stale reviews are not handed back.
-export const ENGINE_VERSION = 'engine-8';
+export const ENGINE_VERSION = 'engine-9';
 
 // `input: 'images'` means the list was read from photos, where a statement or price can be missed or misread.
 // state: the USPS code the uploader chose, if any; it overrides the list's address.
@@ -82,6 +83,7 @@ export function runChecks(x: GplExtraction, ruleset: Ruleset, opts: RunOptions):
   const stateChecks =
     jurisdiction.state === 'TX' ? runTexasChecks(x, corpus, matches, ruleset.text_matching.thresholds)
     : jurisdiction.state === 'FL' ? runFloridaChecks(x)
+    : jurisdiction.state === 'OH' ? runOhioChecks(matches)
     : [];
   for (const { check, outcome } of stateChecks) {
     findings.push({
