@@ -2,13 +2,15 @@ import { DISCLOSURE_IDS, type GplExtraction } from '../extraction';
 import { CHECKS, type CheckContext, type DeterministicCheckId } from './checks';
 import { evaluateConditions, type Matches } from './conditions';
 import { semanticOutcome, type SemanticCheckId, type SemanticResults } from './semantic';
-import { isCrematoryNotice, jurisdictionOf, runTexasChecks, TX_RULESET } from './texas';
+import { runFloridaChecks } from './florida';
+import { jurisdictionOf, STATE_RULESETS } from './states';
+import { isCrematoryNotice, runTexasChecks } from './texas';
 import { buildCorpus, matchCompleteList, matchDisclosure } from './text';
 import { VERDICTS, type Finding, type Outcome, type Report, type Ruleset, type RulesetCheck, type Verdict } from './types';
 
 // `semantic` is null or absent when the model step was skipped or failed; those checks go to notRun.
 // Bump on any change to how checks map to verdicts: it is part of the reuse key, so stale reviews are not handed back.
-export const ENGINE_VERSION = 'engine-7';
+export const ENGINE_VERSION = 'engine-8';
 
 // `input: 'images'` means the list was read from photos, where a statement or price can be missed or misread.
 // state: the USPS code the uploader chose, if any; it overrides the list's address.
@@ -75,10 +77,13 @@ export function runChecks(x: GplExtraction, ruleset: Ruleset, opts: RunOptions):
     }
   }
 
-  // Texas adds its own checks for a Texas provider (src/rules/texas.ts); elsewhere none run.
+  // A state with its own price-list checks adds them (src/rules/states.ts); elsewhere none run.
   const jurisdiction = jurisdictionOf(x, opts.state);
-  const texas = runTexasChecks(x, corpus, matches, ruleset.text_matching.thresholds, jurisdiction);
-  for (const { check, outcome } of texas) {
+  const stateChecks =
+    jurisdiction.state === 'TX' ? runTexasChecks(x, corpus, matches, ruleset.text_matching.thresholds)
+    : jurisdiction.state === 'FL' ? runFloridaChecks(x)
+    : [];
+  for (const { check, outcome } of stateChecks) {
     findings.push({
       checkId: check.id,
       ...verdictOf(check, outcome, opts.input ?? 'pdf'),
@@ -102,6 +107,7 @@ export function runChecks(x: GplExtraction, ruleset: Ruleset, opts: RunOptions):
 
   const counts = Object.fromEntries(VERDICTS.map((v) => [v, 0])) as Record<Verdict, number>;
   for (const f of findings) counts[f.verdict]++;
-  const rulesets = [`${ruleset.id}@${ruleset.version}`, ...(texas.length ? [`${TX_RULESET.id}@${TX_RULESET.version}`] : [])];
+  const state = jurisdiction.state && Object.hasOwn(STATE_RULESETS, jurisdiction.state) ? STATE_RULESETS[jurisdiction.state as keyof typeof STATE_RULESETS] : null;
+  const rulesets = [`${ruleset.id}@${ruleset.version}`, ...(state ? [`${state.ruleset.id}@${state.ruleset.version}`] : [])];
   return { rulesetId: ruleset.id, rulesetVersion: ruleset.version, rulesets, jurisdiction, findings, counts, notRun };
 }

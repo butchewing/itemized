@@ -1,0 +1,53 @@
+{
+  "id": "fl-497",
+  "version": "2026.1",
+  "title": "Florida General Price List checks (Florida Statutes Ch. 497)",
+  "scope": "Florida providers only: run when the funeral home is in Florida (the state chosen at upload, or else the list's address). Adds what Florida's statute requires of a price list beyond the federal checks (ftc-453). Statute only: the Board's rules (FAC Ch. 69K) are not yet read.",
+  "status": "draft, not legal advice",
+  "source": {
+    "statute": "Florida Statutes Ch. 497, Online Sunshine (leg.state.fl.us), 2026 statutes, read 2026-11-29",
+    "decisions": "Butch, 2026-11-29: the most compliant reading of each open question"
+  },
+  "basis_values": {
+    "statute": "Requirement stated in the Florida Statutes; the check cites the section."
+  },
+  "sections": "Each check lists the ids of the sections of Florida law it rests on: us-fl/fs/<section>.",
+  "checks": [
+    {
+      "id": "FL-001",
+      "title": "Lowest- and highest-priced items named",
+      "cite": "Fla. Stat. §497.152(12)(b)",
+      "sections": ["us-fl/fs/497.152"],
+      "basis": "statute",
+      "engine": "deterministic",
+      "on_violation": "review",
+      "applies_when": "the list gives caskets or outer burial containers as a price range",
+      "test": "for each category priced as a range, the list names its lowest- and highest-priced item",
+      "plain": "Florida law says the price list must itemize the highest- and lowest-priced product and service the funeral home regularly offers. Itemized reads that as applying to each kind of merchandise: when caskets or outer burial containers are shown as a price range, the list should also name the least and most expensive one. A person should confirm."
+    },
+    {
+      "id": "FL-002",
+      "title": "Florida's three statements",
+      "cite": "Fla. Stat. §497.152(12)(b)",
+      "sections": ["us-fl/fs/497.152"],
+      "basis": "statute",
+      "engine": "deterministic",
+      "on_violation": "review",
+      "applies_when": "always, for a Florida list",
+      "test": "the list says the customer may choose only the items desired, will be charged only for the items selected, and that there may be other charges for other items or services",
+      "plain": "Florida law says the price list must state that the customer may choose only the items they want, that they will be charged only for the items they select, and that there may be other charges for other items or other services. The federal selection notice covers the first; the other two must also appear."
+    },
+    {
+      "id": "FL-003",
+      "title": "Preneed processing charges",
+      "cite": "Fla. Stat. §497.4555",
+      "sections": ["us-fl/fs/497.4555"],
+      "basis": "statute",
+      "engine": "deterministic",
+      "on_violation": "review",
+      "applies_when": "the list mentions preneed or prearranged funeral contracts",
+      "test": "the list shows the charge for processing, filing and archiving a preneed contract, or says there is none",
+      "plain": "A funeral home that sells preneed contracts must show on its price lists what it charges for processing, filing and archiving a preneed contract. Itemized reads the General Price List as one of those lists. Whether the home is a preneed licensee is not on the list, so a person should confirm."
+    }
+  ]
+}
