@@ -92,6 +92,9 @@ export function buildSets() {
       docs: Object.entries(manifest).map(([id, m]) => ({
         key: id, list: id, paths: pngs(join(CORPUS_PAGES, id)), mime: 'image/png', truth: null,
         labels: corpusLabels[id] ?? null, redacted: m.required_elements_redacted, pages: m.pages,
+        // The real lists' addresses are redacted, so the manifest records each list's state and the
+        // upload chooses it, as a funeral home would.
+        state: m.state ?? null,
       })),
     },
     // PDFs uploaded as PDFs to a model that reads images: the Worker renders them (src/render.ts). Both
