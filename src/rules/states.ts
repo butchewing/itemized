@@ -1,11 +1,13 @@
 import type { GplExtraction } from '../extraction';
 import { FL_RULESET, isFlorida } from './florida';
+import { isOhio, OH_RULESET } from './ohio';
 import { isTexas, TX_RULESET } from './texas';
 
 // States with their own price-list checks. Anything else gets the federal checks only.
 export const STATE_RULESETS = {
   TX: { name: 'Texas', ruleset: TX_RULESET, isHere: isTexas },
   FL: { name: 'Florida', ruleset: FL_RULESET, isHere: isFlorida },
+  OH: { name: 'Ohio', ruleset: OH_RULESET, isHere: isOhio },
 } as const;
 export type CheckedState = keyof typeof STATE_RULESETS;
 export const isCheckedState = (s: string | null): s is CheckedState => !!s && Object.hasOwn(STATE_RULESETS, s);
