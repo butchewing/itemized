@@ -208,7 +208,7 @@ spike.get('/eval/:id', async (c) => {
   if (!read) return c.json({ error: 'no cached extraction' }, 404);
   const x = read.extraction;
   const semantic = await getSemantic(c.env.DB, audit.doc_sha256, audit.provider, kind);
-  const report = (input: 'pdf' | 'images') => runChecks(x, ruleset, { auditDate: EVAL_AUDIT_DATE, semantic, input });
+  const report = (input: 'pdf' | 'images') => runChecks(x, ruleset, { auditDate: EVAL_AUDIT_DATE, semantic, input, state: audit.state });
 
   // The audit behind the newest successful call of each kind for this document and provider made the
   // cached result; its successful calls of that kind are summed, since a batched extraction makes several.
