@@ -30,9 +30,9 @@ Produced by `npm run eval` (`test/eval/run.mjs`). Machine-readable results for t
 | Measure | Value |
 |---|---|
 | Lists run | 12 |
-| Verdicts (fail / review / pass / not applicable) | 0 / 98 / 373 / 57 |
+| Verdicts (fail / review / pass / not applicable) | 0 / 104 / 373 / 60 |
 | Fails per list, mean | 0.0 |
-| Review rate | 18.6% |
+| Review rate | 19.4% |
 | Checks not run | 0 |
 | Name, address or phone checks counted as pass because the element was redacted | 30 |
 | Hand-labeled list: verdict agreement | 39/43 |
@@ -202,11 +202,12 @@ v. Same, PDF rules (the product's choice), muse-open: none.
 - Review rate is reviews divided by checks run. Checks not run are semantic checks whose model step was skipped.
 - Photo and page-image sets run with the photo rule (engine input `images`). Set d also shows the same extraction under the PDF rules, so the true fails the photo rule turns into reviews are visible.
 - Page images for sets d and the real lists are rendered at 150 DPI, 8-bit grayscale, with PDFKit (`test/eval/render-pages.swift`), outside the Worker.
-- Verdicts come from rules engine version `engine-7`.
+- Verdicts come from rules engine version `engine-8`.
 - Cost and model time per review are the extraction call plus the semantic call that produced each cached result, read from the local `model_calls` table. Each document ran once (n=1 per document and model). The numbers carry sampling noise that a single run cannot show.
 - Real price lists run on one provider only: Muse Spark Open (Cloudflare, served by Fireworks) since 2026-11-24, Baseten before that. The harness refuses any real-list file unless the running Worker reports that provider, and a test asserts that rule. Per-list results stay in a private, gitignored folder; this file carries aggregates only.
 - Sets g to l run the same public documents as sets a, b and e on Claude Sonnet 5.5 and Claude Haiku 5.5 through the Anthropic API, at effort low for transcription and for the semantic checks. They are a comparison only; the live site runs Muse Spark 1.3.
 - Texas checks (tx-651@2026.2, TX-001 to TX-006) run when Texas is chosen at upload, or else when the list's address is in Texas; the eval uploads synthetic lists without a state, so the address decides, and uploads each real list with its state from the private manifest, since their addresses are redacted. Sixteen synthetic lists have Texas addresses (syn-07 has none), so the PDF and page-image sets carry 96 Texas labels and the photo sets 24 (4 lists × 6). syn-02 reviews the selection notice (TX-002); syn-11's reworded notice is left to the federal check. syn-13 and syn-14 price and blank the life insurance claim filing (TX-001); syn-15 and syn-16 are combined funeral homes and crematories without and with the crematory notice (TX-003) and the third-party insurance statement (TX-004). syn-02 and syn-12 price caskets one by one without naming wood type or lining, and syn-17 names both (TX-005). Every list but syn-17 prints a license number (TX-006); the phone photos were taken before that line was added, so TX-006 reviews on them. Texas checks run on the real Texas lists in set f; per-list results stay private.
+- Florida checks (fl-497@2026.1, FL-001 to FL-003; statute only, every check a review) run the same way. No synthetic list is in Florida, so they run only on the real Florida lists in set f and in unit tests (test/florida.test.ts).
 - Cloudflare-hosted Gemma 4 26B, Llama 4 Scout and Qwen 3.8 27B (sets m to r) did not finish one document each on 2026-11-24: Workers AI timed out after about 6 minutes, or the harness after 10, so they have no rows. Mistral Large 4 on Ollama Cloud (sets s and t) has not run yet.
 
 ## Rerun
@@ -226,4 +227,4 @@ node test/eval/run.mjs --sets a,b,c,d,e
 
 Spend is capped per run and provider: $1 on Muse Spark 1.3 (Meta Model API), $4 on Muse Spark Open (Cloudflare, served by Fireworks), $1 on Gemma 4 26B (Cloudflare-hosted), $1 on Llama 4 Scout (Cloudflare-hosted), $2 on Qwen 3.8 27B (Cloudflare-hosted), $2 on Mistral Large 4 (Ollama Cloud), $7 on Claude Sonnet 5.5 (Anthropic API), $3 on Claude Haiku 5.5 (Anthropic API) (override with `--cap-<provider>`). Set f needs the private corpus, so leave it out of `--sets` elsewhere.
 
-The last run (sets on Muse Spark Open (Cloudflare, served by Fireworks)) spent $0.0000 on Muse Spark Open (Cloudflare, served by Fireworks).
+The last run (sets on Muse Spark 1.3 (Meta Model API)) spent $0.0000 on Muse Spark 1.3 (Meta Model API).

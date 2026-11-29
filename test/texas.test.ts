@@ -7,7 +7,8 @@ import { parseExtraction, type ExtractedItem, type GplExtraction } from '../src/
 import { fixPromptText, renderLetterHtml } from '../src/letter';
 import { runChecks } from '../src/rules/engine';
 import synLabels from '../prep/synthetic/labels.json';
-import { isCrematoryNotice, isTexas, jurisdictionOf } from '../src/rules/texas';
+import { jurisdictionOf } from '../src/rules/states';
+import { isCrematoryNotice, isTexas } from '../src/rules/texas';
 import type { Verdict } from '../src/rules/types';
 
 const FIXTURES = join(import.meta.dirname, 'fixtures/extractions');
