@@ -1,7 +1,7 @@
 import ruleset from '../prep/rules/ftc-453@2026.1.json';
 import txRuleset from '../prep/rules/tx-651@2026.2.json';
 import { STATES } from './audit';
-import { isCheckedState, STATE_RULESETS } from './rules/states';
+import { FEDERAL_EXEMPTIONS, isCheckedState, isExemptState, STATE_RULESETS } from './rules/states';
 import type { GplExtraction } from './extraction';
 import type { Finding, Report, Verdict } from './rules/types';
 
@@ -32,6 +32,11 @@ export function stateSentence(report: Report, extraction: GplExtraction | null):
       ? `${name} requirements were checked because ${name} was chosen as the funeral home’s state.`
       : `${name} requirements were checked because the list’s address is in ${name}.`;
   }
+  if (isExemptState(j.state)) {
+    const ex = FEDERAL_EXEMPTIONS[j.state];
+    const why = j.source === 'upload' ? `${ex.name} was chosen as the funeral home’s state` : `The list’s address is in ${ex.name}`;
+    return `${why}. ${ex.name} holds a partial exemption from the federal Funeral Rule (${ex.source}): only its rules against misrepresentations and required purchases, 16 CFR 453.3(a)–(d) and 453.4, apply there, so the other federal checks are marked not applicable. Itemized does not check ${ex.name} law.`;
+  }
   if (j.state) {
     const name = STATES[j.state] ?? j.state;
     return `${name} was chosen as the funeral home’s state. Itemized does not check ${name} law, so only the federal Funeral Rule was checked.`;
@@ -41,7 +46,7 @@ export function stateSentence(report: Report, extraction: GplExtraction | null):
     : 'Only the federal Funeral Rule was checked: the list shows no address, and no state was chosen.';
 }
 
-export const LIMITS_PARAGRAPHS = `<p>Itemized is an automated, AI-assisted check of a General Price List against the federal FTC Funeral Rule (16 CFR Part 453). When the funeral home is in Texas, Florida or Ohio, by the state chosen at upload or else by the list’s address, it also checks a few price-list requirements that state adds: in Texas, Occupations Code §651.405 and §651.4055 and Texas Funeral Service Commission rules 22 TAC §203.9, §203.46 and §203.49; in Florida, Florida Statutes §497.152(12)(b) and §497.4555; in Ohio, which adopts the federal rule, Ohio Revised Code §4717.13. It does not check any other state law. It does not check the Casket Price List, the Outer Burial Container Price List, the Urn Price List or the Statement of Funeral Goods and Services Selected.</p>
+export const LIMITS_PARAGRAPHS = `<p>Itemized is an automated, AI-assisted check of a General Price List against the federal FTC Funeral Rule (16 CFR Part 453). When the funeral home is in Texas, Florida or Ohio, by the state chosen at upload or else by the list’s address, it also checks a few price-list requirements that state adds: in Texas, Occupations Code §651.405 and §651.4055 and Texas Funeral Service Commission rules 22 TAC §203.9, §203.46 and §203.49; in Florida, Florida Statutes §497.152(12)(b) and §497.4555; in Ohio, which adopts the federal rule, Ohio Revised Code §4717.13. It does not check any other state law. In Arizona, which the FTC exempted from most of the federal rule in 1987, it applies only the federal provisions that still apply there. It does not check the Casket Price List, the Outer Burial Container Price List, the Urn Price List or the Statement of Funeral Goods and Services Selected.</p>
       <p>The AI can misread documents, especially photos. These results are not legal advice and are not a finding that anyone broke the law.</p>
       <p><strong>Funeral homes:</strong> confirm any result with your attorney or your state funeral regulator before acting on it.</p>
       <p><strong>Families:</strong> if something here concerns you, ask the funeral home about it. You can also contact the Federal Trade Commission or the state agency that licenses funeral homes.</p>`;
