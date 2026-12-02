@@ -4,14 +4,14 @@ import { evaluateConditions, type Matches } from './conditions';
 import { semanticOutcome, type SemanticCheckId, type SemanticResults } from './semantic';
 import { runFloridaChecks } from './florida';
 import { runOhioChecks } from './ohio';
-import { jurisdictionOf, STATE_RULESETS } from './states';
+import { FEDERAL_EXEMPTIONS, isExemptState, jurisdictionOf, STATE_RULESETS } from './states';
 import { isCrematoryNotice, runTexasChecks } from './texas';
 import { buildCorpus, matchCompleteList, matchDisclosure } from './text';
 import { VERDICTS, type Finding, type Outcome, type Report, type Ruleset, type RulesetCheck, type Verdict } from './types';
 
 // `semantic` is null or absent when the model step was skipped or failed; those checks go to notRun.
 // Bump on any change to how checks map to verdicts: it is part of the reuse key, so stale reviews are not handed back.
-export const ENGINE_VERSION = 'engine-9';
+export const ENGINE_VERSION = 'engine-10';
 
 // `input: 'images'` means the list was read from photos, where a statement or price can be missed or misread.
 // state: the USPS code the uploader chose, if any; it overrides the list's address.
@@ -95,6 +95,17 @@ export function runChecks(x: GplExtraction, ruleset: Ruleset, opts: RunOptions):
       plain: check.plain,
       evidence: outcome.evidence,
     });
+  }
+
+  // A state the FTC exempted in part: federal checks resting only on exempted provisions do not apply.
+  if (isExemptState(jurisdiction.state)) {
+    const ex = FEDERAL_EXEMPTIONS[jurisdiction.state];
+    for (const f of findings) {
+      if (/^C-/.test(f.checkId) && !(f.cite && ex.keeps.test(f.cite))) {
+        f.verdict = 'not_applicable';
+        f.reason = `${ex.name} is exempt from this part of the federal Funeral Rule (${ex.source})`;
+      }
+    }
   }
 
   // A combined funeral home and crematory in Texas must print both notices. When the federal
