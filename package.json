@@ -21,9 +21,9 @@
     "pdfjs-dist": "6.5.438"
   },
   "devDependencies": {
-    "typescript": "7.0.2",
-    "vitest": "5.1.0",
-    "wrangler": "4.163.0"
+    "typescript": "7.1.2",
+    "vitest": "5.1.2",
+    "wrangler": "4.176.1"
   },
   "cloudflare": {
     "bindings": {
