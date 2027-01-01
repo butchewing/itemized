@@ -15,15 +15,15 @@
     "eval": "node test/eval/run.mjs --config wrangler.production.jsonc"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.8.0",
+    "@anthropic-ai/sdk": "1.14.0",
     "@cloudflare/puppeteer": "2.0.1",
-    "hono": "4.13.19",
+    "hono": "4.13.26",
     "pdfjs-dist": "6.5.438"
   },
   "devDependencies": {
-    "typescript": "7.0.2",
-    "vitest": "5.1.0",
-    "wrangler": "4.163.0"
+    "typescript": "7.1.2",
+    "vitest": "5.1.2",
+    "wrangler": "4.176.1"
   },
   "cloudflare": {
     "bindings": {
